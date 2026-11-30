@@ -59,7 +59,7 @@
     <div class="hidden lg:flex items-center gap-5 shrink-0">
       <button onclick="toggleAutoPlay()" class="px-4 py-2.5 rounded-xl bg-slate-800 active:scale-95 border border-slate-600 text-sm font-semibold flex items-center gap-2 transition">
         <span id="play-icon" class="text-emerald-400">⏸</span>
-        <span id="play-text">자동롤링 중 (15s)</span>
+        <span id="play-text">자동롤링 중 (10s)</span>
       </button>
       <div class="text-right">
         <div id="current-date" class="text-sm font-medium text-slate-400">&nbsp;</div>
@@ -128,7 +128,7 @@
   const STALE_H = { news: 30, jobs: 8 * 24 };   // 이 시간이 지나면 "갱신 지연"
   const CATEGORIES = ['전체', '공정/소자', '첨단패키징', '회로설계', '장비/설비', '품질/테스트'];
   const MAJORS = ['재료', '화학', '전자전기'];
-  const ROLLING_INTERVAL = 15;
+  const ROLLING_INTERVAL = 10;
   const NEWS_INTERVAL = 10;
   let newsSeconds = 0;
   // 폰에서는 넘김·자동재생 없이 전부 펼쳐 스크롤로 본다. QR 대신 카드를 눌러 연다.
@@ -488,7 +488,7 @@
     if (on) timerSeconds = newsSeconds = 0;
     document.getElementById('play-icon').innerText = on ? '⏸' : '▶';
     document.getElementById('play-icon').className = on ? 'text-emerald-400' : 'text-amber-400';
-    document.getElementById('play-text').innerText = on ? '자동롤링 중 (15s)'
+    document.getElementById('play-text').innerText = on ? '자동롤링 중 (10s)'
       : (held ? '보는 중 — 20초 뒤 자동 재개' : '일시정지됨 (터치하여 재생)');
     updateProgressBar();
   }
