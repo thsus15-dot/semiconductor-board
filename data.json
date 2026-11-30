@@ -1,6 +1,6 @@
 {
   "newsUpdatedAt": "2026-11-30T22:48:55+09:00",
-  "jobsUpdatedAt": "2026-11-27T08:31:42+09:00",
+  "jobsUpdatedAt": "2026-11-30T22:54:13+09:00",
   "sample": false,
   "jobs": [
     {
@@ -280,6 +280,76 @@
       "deadline": "2026-12-03",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55470530",
       "added": "2026-11-25"
+    },
+    {
+      "company": "SFA반도체",
+      "title": "[공채] 2026년 5차 수시채용 — 20개 부문",
+      "category": "첨단패키징",
+      "majors": [
+        "재료",
+        "화학",
+        "전자전기"
+      ],
+      "location": "경기 화성·충남 아산",
+      "experience": "신입·경력 (대졸 이상)",
+      "deadline": "2026-12-06",
+      "url": "https://linkareer.com/activity/366475",
+      "added": "2026-11-30"
+    },
+    {
+      "company": "아이에스시",
+      "title": "2026년 전자해석 신입/경력 채용",
+      "category": "품질/테스트",
+      "majors": [
+        "전자전기"
+      ],
+      "location": "경기 성남·수원·안산·평택",
+      "experience": "신입·경력 (석사 이상)",
+      "deadline": "2026-12-06",
+      "url": "https://linkareer.com/activity/367136",
+      "added": "2026-11-30"
+    },
+    {
+      "company": "하나머티리얼즈(주)",
+      "title": "[신입/경력] Si 가공 공정 Eng 모집",
+      "category": "공정/소자",
+      "majors": [
+        "재료",
+        "화학",
+        "전자전기"
+      ],
+      "location": "충남 천안",
+      "experience": "신입·경력 (대졸 이상)",
+      "deadline": "2026-12-24",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55659028",
+      "added": "2026-11-30"
+    },
+    {
+      "company": "덕산하이메탈(주)",
+      "title": "각 부문별 연구직 채용",
+      "category": "첨단패키징",
+      "majors": [
+        "재료",
+        "화학"
+      ],
+      "location": "울산 북구",
+      "experience": "경력무관 (대졸 이상)",
+      "deadline": "2026-12-16",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55691353",
+      "added": "2026-11-30"
+    },
+    {
+      "company": "(주)라닉스",
+      "title": "펌웨어 개발자-보안IC, 보안모듈 (신입)",
+      "category": "회로설계",
+      "majors": [
+        "전자전기"
+      ],
+      "location": "서울 강남구",
+      "experience": "신입 (대졸 이상)",
+      "deadline": "2026-12-12",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55568635",
+      "added": "2026-11-30"
     }
   ],
   "news": [
