@@ -1,5 +1,5 @@
 {
-  "newsUpdatedAt": "2026-12-01T08:27:14+09:00",
+  "newsUpdatedAt": "2026-12-02T08:27:16+09:00",
   "jobsUpdatedAt": "2026-12-01T08:31:50+09:00",
   "sample": false,
   "jobs": [
@@ -482,71 +482,97 @@
   "news": [
     {
       "scope": "daily",
-      "tag": "메모리·경영",
+      "tag": "시황·수출",
+      "press": "ZDNet",
+      "time": "12/01",
+      "title": "11월 수출 1216억 달러 '역대 최대'…265% 증가 반도체 견인",
+      "summary": [
+        "11월 반도체 수출 629.8억 달러…전년비 264.9%↑ 역대 최대",
+        "HBM·데이터센터용 eSSD 수요로 3개월 연속 500억 달러 돌파",
+        "전체 수출(1216.4억 달러) 중 반도체 비중 51.8%로 과반 차지"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261201113151"
+    },
+    {
+      "scope": "daily",
+      "tag": "투자·소부장",
+      "press": "ZDNet",
+      "time": "12/01",
+      "title": "협력사 위해 9천억 쏘는 SK하이닉스…분석 센터 이어 테스트베드도 구축",
+      "summary": [
+        "용인 클러스터 1기 팹 내 개방형 실증 '트리니티 팹' 내년 5월 개소",
+        "2031년까지 8746억원 투입…양산 라인 동일 12인치 장비 55대 구축",
+        "소부장 협력사에 800평 양산성 평가·200평 독립 R&D 공간 제공"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261201090818"
+    },
+    {
+      "scope": "daily",
+      "tag": "파운드리",
+      "press": "디일렉",
+      "time": "12/01",
+      "title": "삼성 파운드리 구매 문건 보니…포토마스크 발주액 25% 급증",
+      "summary": [
+        "올해 10월 말까지 외주 포토마스크 누적 구매액 전년비 약 25%↑",
+        "연말 총 구매액 3000억원 추정…신규 칩 개발·양산 품목 확대",
+        "내년부터 코로나19 이후 처음으로 포토마스크 구매 단가 인상 결정"
+      ],
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66150"
+    },
+    {
+      "scope": "daily",
+      "tag": "공정·소재",
+      "press": "디일렉",
+      "time": "12/01",
+      "title": "SKMP, SK하이닉스 EUV 신너 공급사 첫 선정... 이엔에프와 2파전",
+      "summary": [
+        "SK하이닉스, EUV 노광공정용 신너 신규 공급사로 SKMP 첫 선정",
+        "기존 이엔에프테크놀로지 단독 구조서 이원화로 소재 수급 안정화",
+        "재원산업 증류탑으로 폐신너 정제·재생해 이천·청주·용인 팹 공급"
+      ],
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66131"
+    },
+    {
+      "scope": "daily",
+      "tag": "메모리·공정",
+      "press": "ZDNet",
+      "time": "12/01",
+      "title": "400단 낸드 넘어선 삼성전자…'온디바이스 AI' 정조준",
+      "summary": [
+        "430단대 V10 낸드를 4·8단 적층한 온디바이스 AI용 'z낸드-O' 개발",
+        "와이어본딩 대신 TSV 수직 연결로 데이터 속도·전력효율 동시 개선",
+        "원가·수율 부담 있는 V10 낸드 수요를 고부가 AI 메모리로 선제 창출"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261201144809"
+    },
+    {
+      "scope": "daily",
+      "tag": "해외",
+      "press": "TrendForce(영문)",
+      "time": "12/01",
+      "title": "JSR 포토레지스트 납기 4개월로 지연…중국 선단 공정 확대 차질 우려",
+      "summary": [
+        "日 JSR 포토레지스트 리드타임 3→4개월 연장, 내년 추가 지연 우려",
+        "14nm 이하 멀티패터닝 의존 높은 中 팹, PR 소모량 많아 타격 우려",
+        "중국 국산화 가속에도 일본계 핵심 소재 병목으로 선단 증산 압박"
+      ],
+      "url": "https://www.trendforce.com/news/2026/12/01/breaking-photoresist-supply-squeeze-threatens-chinas-advanced-node-push-as-jsr-lead-times-reportedly-hit-4-months/"
+    },
+    {
+      "scope": "daily",
+      "tag": "해외·AI",
       "press": "서울경제",
       "time": "12/01",
-      "title": "분기 100조 영업익에도 고삐 죄는 삼성 메모리 새 수장…“절대 경쟁력 되찾자” [Biz-플러스]",
+      "title": "中 수요 사라지자…“엔비디아 칩 임대료 2주새 40% 떨어져”",
       "summary": [
-        "황상준 신임 메모리사업부장, 취임 첫 임직원 메시지 발표",
-        "HBM4E 양산 경쟁 대비 전 공정 수율·원가 경쟁력 주문",
-        "빅테크 맞춤형 수요 확대에 다년간 장기 공급계약 협력 강조"
+        "美 상무부, 11월 19일부터 해외 데이터센터의 中 고객 연산 제공 허가제",
+        "동남아 클라우드 이용 막힌 中 기업 재임대 요청에 임대료 하락세",
+        "엔비디아 최첨단 서버 다년 임대료 2주 새 30~40% 하락(디인포메이션)"
       ],
-      "url": "https://www.sedaily.com/article/20120952"
+      "url": "https://www.sedaily.com/article/20121478"
     },
     {
-      "scope": "daily",
-      "tag": "투자·팹",
-      "press": "매일경제",
-      "time": "11/30",
-      "title": "[단독] 하이닉스, 美 D램팹 연내 착공 나선다",
-      "summary": [
-        "SK하이닉스, 美 오하이오 인텔 용지에 D램 팹 연내 착공 추진",
-        "합작 대신 단독 운영 검토…연말 착공 시 35% 세액공제 요건 겨냥",
-        "국가핵심기술 해당 여부 등 한국 정부와 세부 승인 사항 조율 중"
-      ],
-      "url": "https://www.mk.co.kr/news/business/12221979"
-    },
-    {
-      "scope": "daily",
-      "tag": "첨단패키징",
-      "press": "블로터",
-      "time": "11/30",
-      "title": "[단독] 한미반도체, 옵틱스 TC 본더 내년 출시…광패키징 시장 정조준",
-      "summary": [
-        "AI 광통신 패키징(CPO)용 신규 장비 '옵틱스 TC 본더' 내년 출시",
-        "HBM용 TC 본더에 이어 차세대 AI 네트워크 후공정 시장 공략",
-        "메모리·시스템반도체 아우르는 AI 패키징 장비 포트폴리오 다변화"
-      ],
-      "url": "https://www.bloter.net/news/articleView.html?idxno=679969"
-    },
-    {
-      "scope": "daily",
-      "tag": "후공정·부품",
-      "press": "이코노미트리뷴",
-      "time": "11/30",
-      "title": "[단독] 삼성전기, 필리핀에 AI 반도체 핵심부품 생산거점 구축 추진…후공정 내재화 시동",
-      "summary": [
-        "필리핀 법인, 실리콘 커패시터 조립·검사·포장 사업 신규 등록",
-        "외주(OSAT) 의존하던 후공정 일부 내재화로 품질·원가 강화",
-        "GPU 등 AI 가속기 전력 안정용 핵심 수동부품 공급 대응"
-      ],
-      "url": "https://www.economytribune.co.kr/news/articleView.html?idxno=3904557"
-    },
-    {
-      "scope": "daily",
-      "tag": "시황·가격",
-      "press": "서울경제",
-      "time": "11/30",
-      "title": "11월 D램 값 상승률 1.8%로 ‘뚝’… 낸드는 ‘23개월 만 에 하락 전환’",
-      "summary": [
-        "11월 PC용 범용 D램(DDR4 8Gb) 고정거래가 28달러(전월비 1.8%↑)",
-        "8개월 연속 상승했으나 월 4~25%대 급등세 꺾이며 상승폭 둔화",
-        "범용 낸드(128Gb MLC)는 28.2달러로 8.0%↓…23개월 만에 하락 전환"
-      ],
-      "url": "https://www.sedaily.com/article/20120917"
-    },
-    {
-      "scope": "daily",
+      "scope": "weekly",
       "tag": "해외·기판",
       "press": "뉴스핌",
       "time": "11/30",
@@ -559,7 +585,20 @@
       "url": "https://www.newspim.com/news/view/20261130000979"
     },
     {
-      "scope": "daily",
+      "scope": "weekly",
+      "tag": "시황·가격",
+      "press": "서울경제",
+      "time": "11/30",
+      "title": "11월 D램 값 상승률 1.8%로 ‘뚝’… 낸드는 ‘23개월 만 에 하락 전환’",
+      "summary": [
+        "11월 PC용 범용 D램(DDR4 8Gb) 고정거래가 28달러(전월비 1.8%↑)",
+        "8개월 연속 상승했으나 월 4~25%대 급등세 꺾이며 상승폭 둔화",
+        "범용 낸드(128Gb MLC)는 28.2달러로 8.0%↓…23개월 만에 하락 전환"
+      ],
+      "url": "https://www.sedaily.com/article/20120917"
+    },
+    {
+      "scope": "weekly",
       "tag": "해외",
       "press": "TrendForce(영문)",
       "time": "11/30",
@@ -599,19 +638,6 @@
     },
     {
       "scope": "weekly",
-      "tag": "공정·로봇",
-      "press": "전자신문",
-      "time": "11/26",
-      "title": "[단독] 삼성 “반도체 공장 무인화”… 로봇팀 꾸렸다",
-      "summary": [
-        "삼성 DS, 글로벌 제조&인프라총괄 산하 '로보틱스팀' 신설",
-        "장비 유지보수·부품 교체 등 수작업에 AGV·AMR·로봇팔 도입",
-        "연내 협력사 선정·내년 평가 거쳐 2028년 팹 현장 투입 목표"
-      ],
-      "url": "https://www.etnews.com/20261126000296"
-    },
-    {
-      "scope": "weekly",
       "tag": "통상·관세",
       "press": "산업통상부",
       "time": "11/26",
@@ -622,19 +648,6 @@
         "최종 관세 발표 시까지 한미 관세합의 존중·미측과 긴밀 협의 예정"
       ],
       "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172453/view?mno=&pageIndex=1"
-    },
-    {
-      "scope": "weekly",
-      "tag": "해외·AI",
-      "press": "서울경제",
-      "time": "11/26",
-      "title": "“엔비디아, 동남아행 칩 출하 중단”…中 우회 접근 ‘봉쇄’",
-      "summary": [
-        "엔비디아, 말레이시아·싱가포르·태국·인도네시아행 AI 서버 출하 중단",
-        "美 상무부, 클라우드 임대 통한 中 우회 차단(90일 내 별도 허가) 규제",
-        "델·슈퍼마이크로 등 선적 보류 통보…아태 데이터센터 투자 위축 우려"
-      ],
-      "url": "https://www.sedaily.com/article/20119464"
     },
     {
       "scope": "weekly",
@@ -661,19 +674,6 @@
         "CXMT, 하이브리드 본딩 32Gb DDR5·LPDDR6 논문 채택"
       ],
       "url": "https://www.thelec.kr/news/articleView.html?idxno=65899"
-    },
-    {
-      "scope": "weekly",
-      "tag": "채용",
-      "press": "동아일보",
-      "time": "11/24",
-      "title": "美마이크론, 韓서 채용행사… HBM 인력 등 대규모 모집",
-      "summary": [
-        "23~25일 신입·2년 미만, 27~29일 5년 이상 경력직 코엑스 면접",
-        "공정·장비·품질·HBM·첨단패키징 등 대만·싱가포르·일본 배치",
-        "경력 기준 8년→5년 완화·정착지원금 등 국내 인재 확보 총력"
-      ],
-      "url": "https://www.donga.com/news/Economy/article/all/20261124/135083676/2"
     }
   ],
   "ticker": [
