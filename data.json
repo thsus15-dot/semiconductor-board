@@ -1,6 +1,6 @@
 {
   "newsUpdatedAt": "2026-12-03T08:27:18+09:00",
-  "jobsUpdatedAt": "2026-12-02T08:32:01+09:00",
+  "jobsUpdatedAt": "2026-12-03T08:31:39+09:00",
   "sample": false,
   "jobs": [
     {
@@ -519,6 +519,33 @@
       "deadline": "2026-12-13",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55286118",
       "added": "2026-12-02"
+    },
+    {
+      "company": "(주)디엔에프",
+      "title": "화학제품 생산관리 업무 담당자 모집",
+      "category": "공정/소자",
+      "majors": [
+        "화학",
+        "재료"
+      ],
+      "location": "대전 대덕구",
+      "experience": "경력무관 (대졸 이상)",
+      "deadline": "2026-12-14",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713800",
+      "added": "2026-12-03"
+    },
+    {
+      "company": "(주)아진엑스텍",
+      "title": "생산기술팀 사원 모집",
+      "category": "장비/설비",
+      "majors": [
+        "전자전기"
+      ],
+      "location": "경북 구미시",
+      "experience": "신입·경력 (고졸 이상)",
+      "deadline": "2026-12-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55428755",
+      "added": "2026-12-03"
     }
   ],
   "news": [
