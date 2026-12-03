@@ -1,6 +1,6 @@
 {
   "newsUpdatedAt": "2026-12-04T08:27:32+09:00",
-  "jobsUpdatedAt": "2026-12-03T08:31:39+09:00",
+  "jobsUpdatedAt": "2026-12-04T08:31:55+09:00",
   "sample": false,
   "jobs": [
     {
@@ -521,8 +521,21 @@
       "added": "2026-12-02"
     },
     {
+      "company": "DB글로벌칩",
+      "title": "경력사원 및 인턴 공개채용 — 연구/R&D",
+      "category": "회로설계",
+      "majors": [
+        "전자전기"
+      ],
+      "location": "경기 성남시 분당구",
+      "experience": "신입·인턴·경력 (대졸 이상)",
+      "deadline": "2026-12-16",
+      "url": "https://linkareer.com/activity/368819",
+      "added": "2026-12-04"
+    },
+    {
       "company": "(주)디엔에프",
-      "title": "화학제품 생산관리 업무 담당자 모집",
+      "title": "전구체 합성, ADL/CVD공정 연구원 모집",
       "category": "공정/소자",
       "majors": [
         "화학",
@@ -530,9 +543,9 @@
       ],
       "location": "대전 대덕구",
       "experience": "경력무관 (대졸 이상)",
-      "deadline": "2026-12-14",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713800",
-      "added": "2026-12-03"
+      "deadline": "2026-12-16",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745205",
+      "added": "2026-12-04"
     },
     {
       "company": "(주)아진엑스텍",
