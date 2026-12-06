@@ -1,5 +1,5 @@
 {
-  "newsUpdatedAt": "2026-12-04T08:27:32+09:00",
+  "newsUpdatedAt": "2026-12-07T08:30:38+09:00",
   "jobsUpdatedAt": "2026-12-04T08:31:55+09:00",
   "sample": false,
   "jobs": [
@@ -564,6 +564,97 @@
   "news": [
     {
       "scope": "daily",
+      "tag": "해외",
+      "press": "TrendForce(영문)",
+      "time": "12/07",
+      "title": "AWS·엔비디아 SRAM 칩 확대…TSMC 공급 제약 속 삼성 4나노 수혜 전망",
+      "summary": [
+        "AWS·엔비디아, AI 추론칩에 내장 SRAM 채택 확대",
+        "SRAM 미세화 한계·TSMC 캐파 부족에 4나노 주목",
+        "엔비디아 Groq3 LPU 삼성 4나노(수율 80%↑) 양산"
+      ],
+      "url": "https://www.trendforce.com/news/2026/12/07/news-aws-nvidias-sram-push-could-favor-samsung-4nm-amid-high-foundry-costs-tsmc-capacity-constraints/"
+    },
+    {
+      "scope": "daily",
+      "tag": "소부장·수주",
+      "press": "디일렉",
+      "time": "12/07",
+      "title": "아스플로, 반도체 첫 진출 美 빅테크 팹 뚫었다",
+      "summary": [
+        "美 빅테크 텍사스 파일럿 팹 배관 부품 수백만달러 수주",
+        "이달 말 초도 납품…내년 양산 팹 발주 시 물량 확대",
+        "인텔·TSMC·마이크론·美 장비사 L사로 고객군 다변화"
+      ],
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66424"
+    },
+    {
+      "scope": "daily",
+      "tag": "시황·수출",
+      "press": "서울경제",
+      "time": "12/07",
+      "title": "“내년 수출 1.4조弗… 반도체 36.7% 증가”",
+      "summary": [
+        "무역협회, 내년 한국 수출 1조4000억달러(18.6%↑) 전망",
+        "반도체 36.7%↑(약 7000억달러)·컴퓨터(eSSD) 34.5%↑",
+        "메모리 수급 불균형 지속으로 견조한 단가 흐름 예상"
+      ],
+      "url": "https://www.sedaily.com/article/20123222"
+    },
+    {
+      "scope": "daily",
+      "tag": "기판·패키징",
+      "press": "전자신문",
+      "time": "12/06",
+      "title": "삼성·SK하닉, 범용 메모리 기판값 올린다…낙수효과 확산",
+      "summary": [
+        "삼성, DDR5 패키지 기판 단가 15% 안팎 인상 합의",
+        "SK하이닉스도 인상 협의…FC-BGA 투자 쏠림에 품귀",
+        "국내 주요 기판사 수익성 개선 등 소부장 낙수효과 확산"
+      ],
+      "url": "https://www.etnews.com/20261204000269"
+    },
+    {
+      "scope": "daily",
+      "tag": "메모리·공급",
+      "press": "전자신문",
+      "time": "12/06",
+      "title": "SK하이닉스, 24GB LPDDR5X 내년 생산 중단",
+      "summary": [
+        "D램 가격 상승·원가 부담에 24GB 모바일 D램 중단",
+        "스마트폰사 12~16GB 주력 재편으로 고용량 수요 축소",
+        "2023년 세계 첫 양산…고객 요청 시 탄력 대응 계획"
+      ],
+      "url": "https://www.etnews.com/20261206000097"
+    },
+    {
+      "scope": "daily",
+      "tag": "투자·낸드",
+      "press": "ZDNet",
+      "time": "12/05",
+      "title": "SK하이닉스 솔리다임, 美뉴욕 59조 낸드 공장 건설계획 철회",
+      "summary": [
+        "솔리다임, 美 뉴욕주 450억달러 낸드 팹 계획 철회",
+        "낸드 업황 둔화·中 다롄 공장 장비 반입 승인 지연 영향",
+        "유티카 부지 개발 옵션 만료…다롄 수익 기반 조달 차질"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261205120307"
+    },
+    {
+      "scope": "daily",
+      "tag": "공정·소재",
+      "press": "ZDNet",
+      "time": "12/05",
+      "title": "'OLED 소재업체' 에스켐, 3분기 반도체 공정 첨가제 매출 첫 발생",
+      "summary": [
+        "에스켐, 3분기 반도체 SOH(스핀온 하드마스크) 첫 매출",
+        "14억원 투자해 고순도 정밀화학 클린룸·분석장비 구축",
+        "EUV·10nm 이하 미세화 확대에 액상 하드마스크 주목"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261205232938"
+    },
+    {
+      "scope": "weekly",
       "tag": "첨단패키징",
       "press": "뉴스1",
       "time": "12/04",
@@ -576,20 +667,20 @@
       "url": "https://www.news1.kr/industry/general-industry/6374513"
     },
     {
-      "scope": "daily",
-      "tag": "메모리·공급",
-      "press": "매일경제",
+      "scope": "weekly",
+      "tag": "해외·패키징",
+      "press": "디일렉",
       "time": "12/04",
-      "title": "[단독] 삼성전자·애플, D램 장기공급계약 ‘초읽기’",
+      "title": "인텔, 초대형 AI 반도체 패키지 생산 돌입",
       "summary": [
-        "내년 상반기부터 4~5년 D램 장기공급계약 조율",
-        "공급 하한선 설정 후 시황 따라 가격 최종 확정",
-        "AI·HBM 쏠림 속 모바일 D램 공급난 심화 영향"
+        "가로·세로 12cm(레티클 9배) 초대형 AI 패키지 초도 생산",
+        "메모리 3사 HBM 검증 완료…EMIB-T 내년부터 확대",
+        "AWS·MS·시스코 등 첨단 패키징 설계 수주 확보"
       ],
-      "url": "https://www.mk.co.kr/news/business/12211342"
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66414"
     },
     {
-      "scope": "daily",
+      "scope": "weekly",
       "tag": "조직·R&D",
       "press": "ZDNet",
       "time": "12/03",
@@ -602,46 +693,7 @@
       "url": "https://zdnet.co.kr/view/?no=20261203131220"
     },
     {
-      "scope": "daily",
-      "tag": "기판·소재",
-      "press": "한국경제",
-      "time": "12/03",
-      "title": "LG이노텍, 佛 아이데미아에 차세대 스마트 IC 기판 공급",
-      "summary": [
-        "금·팔라듐 도금 없앤 '에코노바' IC 기판 양산",
-        "독자 신소재로 탄소배출 50%↓·내구성 3배 강화",
-        "글로벌 보안기업 아이데미아 공급…유럽·북미 확대"
-      ],
-      "url": "https://www.hankyung.com/article/202612037763i"
-    },
-    {
-      "scope": "daily",
-      "tag": "시황·메모리",
-      "press": "서울경제",
-      "time": "12/03",
-      "title": "AI 열풍에 낸드 시장 114조원 돌파…삼성·SK ‘투톱’ 굳건",
-      "summary": [
-        "3분기 5대 낸드사 매출 862.5억 달러…전분기비 25.2% 성장",
-        "삼성 280억 달러(27.9%) 1위·SK하이닉스 177억 달러(17.8%) 2위",
-        "키옥시아 40%↑로 3위 복귀·마이크론 4위…AI용 eSSD 수요 견인"
-      ],
-      "url": "https://www.sedaily.com/article/20122019"
-    },
-    {
-      "scope": "daily",
-      "tag": "해외",
-      "press": "TrendForce(영문)",
-      "time": "12/03",
-      "title": "테슬라, 메모리 병목에 AI4.5 칩 개발 중단…인텔 파운드리 대안 검토",
-      "summary": [
-        "대역폭 한계로 차량용 AI4.5 칩 개발 중단 보도",
-        "로봇·데이터센터용 AI5·AI6 저전력 변형 검토",
-        "테라팹 일정 불확실성에 인텔 파운드리 위탁 논의"
-      ],
-      "url": "https://www.trendforce.com/news/2026/12/03/news-tesla-reportedly-scraps-ai4-5-over-memory-bottlenecks-eyes-intel-foundry-backup-amid-terafab-delays/"
-    },
-    {
-      "scope": "daily",
+      "scope": "weekly",
       "tag": "해외",
       "press": "TrendForce(영문)",
       "time": "12/03",
@@ -694,32 +746,6 @@
     },
     {
       "scope": "weekly",
-      "tag": "시황·가격",
-      "press": "서울경제",
-      "time": "11/30",
-      "title": "11월 D램 값 상승률 1.8%로 ‘뚝’… 낸드는 ‘23개월 만 에 하락 전환’",
-      "summary": [
-        "11월 PC용 범용 D램(DDR4 8Gb) 고정거래가 28달러(전월비 1.8%↑)",
-        "8개월 연속 상승했으나 월 4~25%대 급등세 꺾이며 상승폭 둔화",
-        "범용 낸드(128Gb MLC)는 28.2달러로 8.0%↓…23개월 만에 하락 전환"
-      ],
-      "url": "https://www.sedaily.com/article/20120917"
-    },
-    {
-      "scope": "weekly",
-      "tag": "해외",
-      "press": "TrendForce(영문)",
-      "time": "11/30",
-      "title": "TSMC, 차세대 공정 로드맵 공개…대부분 2nm(N2U) 유지, A16은 AI 칩 중심",
-      "summary": [
-        "OIP 포럼서 2029년까지 공정 로드맵 공개(N2U·A14·A12)",
-        "후면전력공급(SPR) 적용 A16은 2027년 양산·AI 칩 중심",
-        "일반 고객은 2nm 최종 최적화 N2U 거쳐 A14 전환 전망"
-      ],
-      "url": "https://www.trendforce.com/news/2026/11/30/news-tsmcs-latest-roadmap-signals-most-customers-may-stay-on-2nm-until-a14-with-a16-mainly-for-ai-chips/"
-    },
-    {
-      "scope": "weekly",
       "tag": "정책·업계",
       "press": "디일렉",
       "time": "11/30",
@@ -730,19 +756,6 @@
         "R&D 유연근무·기술인재 자격·미들테크 국산화 등 8대 과제 제안"
       ],
       "url": "https://www.thelec.kr/news/articleView.html?idxno=66092"
-    },
-    {
-      "scope": "weekly",
-      "tag": "해외·장비",
-      "press": "서울경제",
-      "time": "11/27",
-      "title": "“미국은 ASML의 상전 아냐”…중국과 손잡은 네덜란드",
-      "summary": [
-        "네덜란드 통상장관, 美 의회 '매치법'(ASML 대중 추가 통제) 정면 반대",
-        "통과 시 EUV 외 구형 DUV 판매·유지보수 전면 제한…中 매출 비중 20%",
-        "네덜란드 외무장관도 23~25일 방중, 美 NDAA 끼워넣기 저지 대미 로비"
-      ],
-      "url": "https://www.sedaily.com/article/20119619"
     }
   ],
   "ticker": [
