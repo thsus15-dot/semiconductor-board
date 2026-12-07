@@ -1,6 +1,6 @@
 {
   "newsUpdatedAt": "2026-12-08T08:27:34+09:00",
-  "jobsUpdatedAt": "2026-12-07T08:36:08+09:00",
+  "jobsUpdatedAt": "2026-12-08T08:31:09+09:00",
   "sample": false,
   "jobs": [
     {
@@ -466,19 +466,6 @@
       "added": "2026-12-01"
     },
     {
-      "company": "에스씨지㈜",
-      "title": "반도체(PCB)장비설계 캐드원 (신입)",
-      "category": "회로설계",
-      "majors": [
-        "전자전기"
-      ],
-      "location": "경기 안산시",
-      "experience": "신입 (대졸 이상)",
-      "deadline": "2027-01-15",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50376698",
-      "added": "2026-12-01"
-    },
-    {
       "company": "나노종합기술원",
       "title": "2026년도 제4차 정규직 채용 공고",
       "category": "공정/소자",
@@ -670,6 +657,62 @@
       "deadline": "2027-01-01",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746497",
       "added": "2026-12-07"
+    },
+    {
+      "company": "아드반테스트코리아",
+      "title": "Memory SE - 신입",
+      "category": "품질/테스트",
+      "majors": [
+        "전자전기"
+      ],
+      "location": "충남 천안시 서북구",
+      "experience": "신입 (대졸 이상)",
+      "deadline": "2026-12-13",
+      "url": "https://linkareer.com/activity/369399",
+      "added": "2026-12-08"
+    },
+    {
+      "company": "(주)넥스틴",
+      "title": "반도체 검사 장비 Application Engineer",
+      "category": "장비/설비",
+      "majors": [
+        "전자전기",
+        "재료"
+      ],
+      "location": "경기 화성시",
+      "experience": "경력무관 (대졸 이상)",
+      "deadline": "2026-12-13",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714428",
+      "added": "2026-12-08"
+    },
+    {
+      "company": "큐알티(주)",
+      "title": "[신입] [초대졸/청주] 26년 4분기 반도체 신뢰성 시험 운영 채용",
+      "category": "품질/테스트",
+      "majors": [
+        "전자전기",
+        "재료"
+      ],
+      "location": "충북 청주시 흥덕구",
+      "experience": "신입 (초대졸 이상)",
+      "deadline": "2026-12-20",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745910",
+      "added": "2026-12-08"
+    },
+    {
+      "company": "주성엔지니어링(주)",
+      "title": "병역특례(전문연구요원) 특별채용",
+      "category": "공정/소자",
+      "majors": [
+        "재료",
+        "화학",
+        "전자전기"
+      ],
+      "location": "경기 용인시 기흥구",
+      "experience": "경력무관 (대졸 이상)",
+      "deadline": "2027-01-02",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744875",
+      "added": "2026-12-08"
     }
   ],
   "news": [
