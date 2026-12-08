@@ -1,5 +1,5 @@
 {
-  "newsUpdatedAt": "2026-12-08T08:27:34+09:00",
+  "newsUpdatedAt": "2026-12-09T08:27:17+09:00",
   "jobsUpdatedAt": "2026-12-08T08:31:09+09:00",
   "sample": false,
   "jobs": [
@@ -720,69 +720,95 @@
       "scope": "daily",
       "tag": "해외",
       "press": "TrendForce(영문)",
-      "time": "12/07",
-      "title": "미디어텍, TSMC CoWoS-L·인텔 EMIB 결합 특허…구글도 EMIB 유사 기술 모색",
+      "time": "12/08",
+      "title": "니콘, 첨단 패키징용 마스크리스 노광장비 2027년 출시 목표…데카와 AI 칩 수율 제고 협력",
       "summary": [
-        "미디어텍, CoWoS-L·EMIB 결합 패키징 특허 출원",
-        "기판 내 실리콘 브리지 삽입해 컴퓨트 다이 공간 확보",
-        "구글, TSMC에 2028~29년형 EMIB 유사 기술 요청"
+        "니콘, 美 데카와 첨단 패키징 노광 협력 MOU 체결",
+        "다이 위치 오차 실시간 보정해 1㎛ 해상도 구현",
+        "DSP-100 첫 수주 확보…2027년 출시 목표"
       ],
-      "url": "https://www.trendforce.com/news/2026/12/07/news-mediatek-patent-combines-tsmc-cowos-l-intel-emib-google-reportedly-eyes-emib-like-tech-for-2028-29/"
+      "url": "https://www.trendforce.com/news/2026/12/08/news-nikon-eyes-2027-launch-of-maskless-lithography-tools-for-advanced-packaging-taps-deca-to-boost-ai-chip-yields/"
     },
     {
       "scope": "daily",
       "tag": "해외",
       "press": "TrendForce(영문)",
-      "time": "12/07",
-      "title": "中, 3D 낸드 본딩 기술 수출 통제 검토…삼성·SK하이닉스 YMTC 특허 계약 영향 우려",
+      "time": "12/08",
+      "title": "美 수출통제에 대만 ASIC 설계사 타격…TSMC, 중국향 일부 선적 중단 보도",
       "summary": [
-        "中, 웨이퍼 본딩 등 3D 낸드 설계 기술 수출 통제 추진",
-        "삼성 400단대·SK하닉 375단 V10 낸드 특허 계약 영향권",
-        "지식재산권 라이선스도 기술 수출로 분류해 정부 승인 필요"
+        "美 11월 수출통제 여파로 TSMC 중국향 선적 중단 보도",
+        "16·14nm 이하 로직 칩 대상…내년 1분기 웨이퍼 투입 차질",
+        "대만 ASIC 설계사 프로게이트 11월 매출 48.6%↓"
       ],
-      "url": "https://www.trendforce.com/news/2026/12/07/news-china-weighs-3d-nand-bonding-tech-export-curbs-potentially-affecting-samsung-sk-hynixs-ymtc-patent-deals/"
+      "url": "https://www.trendforce.com/news/2026/12/08/news-new-u-s-curbs-hit-taiwans-asic-design-houses-as-tsmc-reportedly-pauses-chinese-shipments-wafer-starts-at-risk-in-1q27/"
     },
     {
       "scope": "daily",
-      "tag": "파운드리",
+      "tag": "M&A·냉각",
+      "press": "서울경제",
+      "time": "12/09",
+      "title": "삼성전자, 미국 모덱서스 19조 원에 인수…역대 최대 M&A",
+      "summary": [
+        "삼성전자, 美 데이터센터 공조업체 모덱서스 19조원 인수",
+        "지분 100% 144.6억달러 현금 취득…하만 이후 최대 규모",
+        "주총·기업결합 심사 거쳐 내년 3분기 인수 마무리 계획"
+      ],
+      "url": "https://www.sedaily.com/article/20124433"
+    },
+    {
+      "scope": "daily",
+      "tag": "정책·투자",
+      "press": "연합인포맥스",
+      "time": "12/09",
+      "title": "정부, 16.4조 AI·반도체 기업투자 속도전…입주·전력 애로 해소",
+      "summary": [
+        "정부, AI·반도체 등 16.4조원 기업투자 지원방안 발표",
+        "DB하이텍 음성 전력반도체 파운드리 1.5조 용수 지원",
+        "용인 반도체산단 8400억원 하수재이용 민자사업 인허가 단축"
+      ],
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448649"
+    },
+    {
+      "scope": "daily",
+      "tag": "기판·패키징",
+      "press": "뉴시스",
+      "time": "12/08",
+      "title": "엔비디아, 남의 공장 짓는 돈까지 댄다…한·대만·일 기판 공장 지원",
+      "summary": [
+        "엔비디아, 한·대만·일 기판 협력사에 증설 자금 선제 지원",
+        "삼성전기·이비덴·유니마이크론과 3년간 생산능력 2.5배 확대",
+        "5년 이상 장기 조달 계획 통해 AI GPU 기판 공급난 해소"
+      ],
+      "url": "https://www.newsis.com/view/NISX20261208_0003900730"
+    },
+    {
+      "scope": "daily",
+      "tag": "채용·인력",
+      "press": "뉴스1",
+      "time": "12/09",
+      "title": "대구서 반도체 배우고 SK하이닉스 취업…등록금 전액 지원 추진",
+      "summary": [
+        "대구시·SK그룹, 내년부터 지역 반도체 인재양성 추진",
+        "대학생 등록금 전액 지원·SK하이닉스 인턴십 기회 제공",
+        "성적·실무 우수자 채용 연계 및 SKALA 대구 캠퍼스 추진"
+      ],
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6380443"
+    },
+    {
+      "scope": "daily",
+      "tag": "전력반도체",
       "press": "ZDNet",
-      "time": "12/07",
-      "title": "삼성 파운드리, 현대차 차량 칩 2나노 생산 논의",
+      "time": "12/08",
+      "title": "고사 위기 韓 SiC·GaN 생태계…중국 등 '해외 종속' 우려",
       "summary": [
-        "삼성, 현대차 ADAS용 칩 5나노→2나노 전환 제안",
-        "8002억원 규모 'K-온디바이스 AI반도체' 과제 일환",
-        "테슬라 외 차량용 2나노 고객 다변화·LPDDR6 IP 대응"
+        "삼성전자 SiC·GaN 사업화 총괄 홍석준 부사장 퇴임",
+        "SK실트론 자회사 청산·LX세미콘 철수 등 생태계 위축",
+        "AI 인프라 전력반도체 수요 느는데 해외 의존 심화 우려"
       ],
-      "url": "https://zdnet.co.kr/view/?no=20261207110331"
+      "url": "https://zdnet.co.kr/view/?no=20261208093126"
     },
     {
-      "scope": "daily",
-      "tag": "설계·IP",
-      "press": "ZDNet",
-      "time": "12/07",
-      "title": "퀄리타스반도체, 2·4나노 선단 공정 IP로 美 AI 반도체 고객 확대",
-      "summary": [
-        "삼성 2나노(GAA) 공정 기반 칩렛 인터페이스 IP 공급",
-        "美 AI 추론 칩사와 4나노 UCIe·PCIe 6.0 계약",
-        "실리콘밸리 현지 법인·엔지니어 배치로 북미 지원 강화"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261207103109"
-    },
-    {
-      "scope": "daily",
-      "tag": "소부장·수주",
-      "press": "디일렉",
-      "time": "12/07",
-      "title": "아스플로, 반도체 첫 진출 美 빅테크 팹 뚫었다",
-      "summary": [
-        "美 빅테크 텍사스 파일럿 팹 배관 부품 수백만달러 수주",
-        "이달 말 초도 납품…내년 양산 팹 발주 시 물량 확대",
-        "인텔·TSMC·마이크론·美 장비사 L사로 고객군 다변화"
-      ],
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66424"
-    },
-    {
-      "scope": "daily",
+      "scope": "weekly",
       "tag": "시황·수출",
       "press": "서울경제",
       "time": "12/07",
@@ -795,7 +821,7 @@
       "url": "https://www.sedaily.com/article/20123222"
     },
     {
-      "scope": "daily",
+      "scope": "weekly",
       "tag": "기판·패키징",
       "press": "전자신문",
       "time": "12/06",
@@ -884,19 +910,6 @@
         "군산공장 연 4700톤 생산…국내 유일 반도체용 폴리실리콘"
       ],
       "url": "https://zdnet.co.kr/view/?no=20261202140555"
-    },
-    {
-      "scope": "weekly",
-      "tag": "시황·수출",
-      "press": "ZDNet",
-      "time": "12/01",
-      "title": "11월 수출 1216억 달러 '역대 최대'…265% 증가 반도체 견인",
-      "summary": [
-        "11월 반도체 수출 629.8억 달러…전년비 264.9%↑ 역대 최대",
-        "HBM·데이터센터용 eSSD 수요로 3개월 연속 500억 달러 돌파",
-        "전체 수출(1216.4억 달러) 중 반도체 비중 51.8%로 과반 차지"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261201113151"
     }
   ],
   "ticker": [
