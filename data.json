@@ -1,6 +1,6 @@
 {
   "newsUpdatedAt": "2026-12-09T08:27:17+09:00",
-  "jobsUpdatedAt": "2026-12-08T08:31:09+09:00",
+  "jobsUpdatedAt": "2026-12-09T08:30:40+09:00",
   "sample": false,
   "jobs": [
     {
@@ -452,20 +452,6 @@
       "added": "2026-12-01"
     },
     {
-      "company": "(주)엠원테크",
-      "title": "반도체장비 부품 품질 검사 사원 채용",
-      "category": "품질/테스트",
-      "majors": [
-        "재료",
-        "전자전기"
-      ],
-      "location": "충남 아산시",
-      "experience": "경력무관 (학력무관)",
-      "deadline": "2026-12-27",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50445667",
-      "added": "2026-12-01"
-    },
-    {
       "company": "나노종합기술원",
       "title": "2026년도 제4차 정규직 채용 공고",
       "category": "공정/소자",
@@ -619,33 +605,6 @@
       "added": "2026-12-07"
     },
     {
-      "company": "KC이노베이션",
-      "title": "[신입/경력] CS 담당(청주)",
-      "category": "장비/설비",
-      "majors": [
-        "전자전기"
-      ],
-      "location": "충북 청주시",
-      "experience": "신입·경력 (고졸 이상)",
-      "deadline": "상시",
-      "url": "https://linkareer.com/activity/363597",
-      "added": "2026-12-07"
-    },
-    {
-      "company": "에스이엠㈜",
-      "title": "반도체 장비 품질관리팀 충원",
-      "category": "품질/테스트",
-      "majors": [
-        "전자전기",
-        "재료"
-      ],
-      "location": "경기 평택시",
-      "experience": "경력무관",
-      "deadline": "2026-12-24",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50424745",
-      "added": "2026-12-07"
-    },
-    {
       "company": "송암시스콤(주)",
       "title": "반도체장비 설치엔지니어 신입",
       "category": "장비/설비",
@@ -713,6 +672,46 @@
       "deadline": "2027-01-02",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744875",
       "added": "2026-12-08"
+    },
+    {
+      "company": "(주)퀄리타스반도체",
+      "title": "Analog Circuit Design Engineer(신입)",
+      "category": "회로설계",
+      "majors": [
+        "전자전기"
+      ],
+      "location": "경기 성남시 분당구",
+      "experience": "신입 (석사 이상)",
+      "deadline": "상시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55729978",
+      "added": "2026-12-09"
+    },
+    {
+      "company": "디아이티(주)",
+      "title": "26년 하반기 반도체장비·AOI 검사장비 부문별 신입/경력 채용",
+      "category": "장비/설비",
+      "majors": [
+        "전자전기",
+        "재료"
+      ],
+      "location": "경기 화성시",
+      "experience": "신입·경력 (대졸 이상)",
+      "deadline": "2026-12-15",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55581379",
+      "added": "2026-12-09"
+    },
+    {
+      "company": "HL만도",
+      "title": "2026년 하반기 월간 신입 채용(12월 모집) — 연구/R&D",
+      "category": "회로설계",
+      "majors": [
+        "전자전기"
+      ],
+      "location": "경기 평택시",
+      "experience": "신입 (대졸 이상)",
+      "deadline": "2026-12-13",
+      "url": "https://linkareer.com/activity/369075",
+      "added": "2026-12-09"
     }
   ],
   "news": [
