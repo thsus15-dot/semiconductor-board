@@ -1,5 +1,5 @@
 {
-  "newsUpdatedAt": "2026-12-09T08:27:17+09:00",
+  "newsUpdatedAt": "2026-12-10T08:27:17+09:00",
   "jobsUpdatedAt": "2026-12-09T08:30:40+09:00",
   "sample": false,
   "jobs": [
@@ -719,30 +719,95 @@
       "scope": "daily",
       "tag": "해외",
       "press": "TrendForce(영문)",
-      "time": "12/08",
-      "title": "니콘, 첨단 패키징용 마스크리스 노광장비 2027년 출시 목표…데카와 AI 칩 수율 제고 협력",
+      "time": "12/09",
+      "title": "라피더스, 엔비디아와 협력…디지털 트윈 기반 자율 팹 구축 추진",
       "summary": [
-        "니콘, 美 데카와 첨단 패키징 노광 협력 MOU 체결",
-        "다이 위치 오차 실시간 보정해 1㎛ 해상도 구현",
-        "DSP-100 첫 수주 확보…2027년 출시 목표"
+        "라피더스, 엔비디아 AI 기술로 치토세 팹 가상화·공정 시뮬레이션",
+        "제조 시뮬레이션·디지털 트윈 통합 플랫폼 DREAM 추진",
+        "세미콘 재팬 2026서 공개…칩 생산 가속 및 자율 팹 목표"
       ],
-      "url": "https://www.trendforce.com/news/2026/12/08/news-nikon-eyes-2027-launch-of-maskless-lithography-tools-for-advanced-packaging-taps-deca-to-boost-ai-chip-yields/"
+      "url": "https://www.trendforce.com/news/2026/12/09/news-rapidus-teams-up-with-nvidia-to-accelerate-chip-production-eyes-autonomous-fabs-with-digital-twins/"
     },
     {
       "scope": "daily",
       "tag": "해외",
       "press": "TrendForce(영문)",
-      "time": "12/08",
-      "title": "美 수출통제에 대만 ASIC 설계사 타격…TSMC, 중국향 일부 선적 중단 보도",
+      "time": "12/09",
+      "title": "TSMC·삼성, 美 수출 허가 지연에 중국 4·5나노 차량용 칩 프로젝트 중단 보도",
       "summary": [
-        "美 11월 수출통제 여파로 TSMC 중국향 선적 중단 보도",
-        "16·14nm 이하 로직 칩 대상…내년 1분기 웨이퍼 투입 차질",
-        "대만 ASIC 설계사 프로게이트 11월 매출 48.6%↓"
+        "美 수출통제 심화로 TSMC·삼성, 중국 4·5나노 차량용 칩 중단 보도",
+        "개발 중 칩부터 테이프아웃·패키징·테스트 단계 제품까지 영향",
+        "美 라이선스 심사 적체로 중국 스마트카 칩 공급 차질 우려"
       ],
-      "url": "https://www.trendforce.com/news/2026/12/08/news-new-u-s-curbs-hit-taiwans-asic-design-houses-as-tsmc-reportedly-pauses-chinese-shipments-wafer-starts-at-risk-in-1q27/"
+      "url": "https://www.trendforce.com/news/2026/12/09/news-tsmc-samsung-reportedly-pause-chinese-4nm-5nm-auto-chip-projects-as-u-s-license-backlog-mounts/"
     },
     {
       "scope": "daily",
+      "tag": "첨단패키징",
+      "press": "디일렉",
+      "time": "12/09",
+      "title": "SK하이닉스, 말레이시아 페낭에 대규모 후공정 거점 짓는다",
+      "summary": [
+        "말레이시아 페낭 약 10만평 부지에 범용 메모리 후공정 거점 낙점",
+        "패키징·테스트·모듈 조립 라인 구축…美·中 외 제3국 첫 진출",
+        "용인·청주 증설에 따른 2027년 이후 웨이퍼 생산 증가 선제 대응"
+      ],
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66621"
+    },
+    {
+      "scope": "daily",
+      "tag": "첨단패키징",
+      "press": "시사저널e",
+      "time": "12/09",
+      "title": "[단독] 삼성전자, 차세대 HBM ‘4단+4단’으로 쌓는다···수율 확보 포석",
+      "summary": [
+        "차세대 3D AI 메모리 zHBM에 '4단+4단' 분할 적층 검토",
+        "하이브리드 카파 본딩(HCB)으로 4단 묶음 만든 뒤 재결합",
+        "고적층 시 접합 불량·검사 난도 낮춰 양산 수율 확보 전략"
+      ],
+      "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425655"
+    },
+    {
+      "scope": "daily",
+      "tag": "기판·패키징",
+      "press": "ZDNet",
+      "time": "12/09",
+      "title": "LG이노텍, 북미 빅테크에 PC CPU용 FC-BGA 공급",
+      "summary": [
+        "구미 드림팩토리서 3분기 PC CPU용 FC-BGA 양산 돌입",
+        "2022년 신사업 투자 발표 후 4년 반 만에 하이엔드 물량 확보",
+        "2027년 AI 서버용 FC-BGA 기판 양산 목표"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261209134655"
+    },
+    {
+      "scope": "daily",
+      "tag": "장비·시황",
+      "press": "디일렉",
+      "time": "12/09",
+      "title": "SEMI \"3분기 반도체 장비 매출액 488억달러...전년비 45% 상승\"",
+      "summary": [
+        "3분기 글로벌 장비 매출 488.4억달러…3개 분기 연속 최고치",
+        "중국 169.5억·대만 114.3억·한국 99.2억달러(96%↑)",
+        "AI·첨단 컴퓨팅 생산능력 확보 위한 제조사 투자 확대 영향"
+      ],
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66610"
+    },
+    {
+      "scope": "daily",
+      "tag": "공정·장비",
+      "press": "디일렉",
+      "time": "12/09",
+      "title": "칼자이즈 꺾은 이솔, 레이저텍 독점 EUV 마스크 검사기 도전",
+      "summary": [
+        "FST 자회사 이솔, 日 레이저텍 독점 EUV 마스크 검사기 도전",
+        "자체 개발 EUV 광원 적용…내년 말까지 검사 방식 검증 목표",
+        "마스크 리뷰기 수주 이어 양산용 검사기 상용화로 기술력 확대"
+      ],
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66499"
+    },
+    {
+      "scope": "weekly",
       "tag": "M&A·냉각",
       "press": "서울경제",
       "time": "12/09",
@@ -755,7 +820,7 @@
       "url": "https://www.sedaily.com/article/20124433"
     },
     {
-      "scope": "daily",
+      "scope": "weekly",
       "tag": "정책·투자",
       "press": "연합인포맥스",
       "time": "12/09",
@@ -768,7 +833,7 @@
       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448649"
     },
     {
-      "scope": "daily",
+      "scope": "weekly",
       "tag": "기판·패키징",
       "press": "뉴시스",
       "time": "12/08",
@@ -779,32 +844,6 @@
         "5년 이상 장기 조달 계획 통해 AI GPU 기판 공급난 해소"
       ],
       "url": "https://www.newsis.com/view/NISX20261208_0003900730"
-    },
-    {
-      "scope": "daily",
-      "tag": "채용·인력",
-      "press": "뉴스1",
-      "time": "12/09",
-      "title": "대구서 반도체 배우고 SK하이닉스 취업…등록금 전액 지원 추진",
-      "summary": [
-        "대구시·SK그룹, 내년부터 지역 반도체 인재양성 추진",
-        "대학생 등록금 전액 지원·SK하이닉스 인턴십 기회 제공",
-        "성적·실무 우수자 채용 연계 및 SKALA 대구 캠퍼스 추진"
-      ],
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6380443"
-    },
-    {
-      "scope": "daily",
-      "tag": "전력반도체",
-      "press": "ZDNet",
-      "time": "12/08",
-      "title": "고사 위기 韓 SiC·GaN 생태계…중국 등 '해외 종속' 우려",
-      "summary": [
-        "삼성전자 SiC·GaN 사업화 총괄 홍석준 부사장 퇴임",
-        "SK실트론 자회사 청산·LX세미콘 철수 등 생태계 위축",
-        "AI 인프라 전력반도체 수요 느는데 해외 의존 심화 우려"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261208093126"
     },
     {
       "scope": "weekly",
@@ -847,19 +886,6 @@
     },
     {
       "scope": "weekly",
-      "tag": "첨단패키징",
-      "press": "뉴스1",
-      "time": "12/04",
-      "title": "삼성전자, '구리선 대신 빛으로 연결'…4나노 광엔진 첫 구현",
-      "summary": [
-        "광반도체·4나노 로직 결합 CPO 광엔진 첫 구현",
-        "채널당 32Gbps·224Gbps 전송, 3.85pJ/bit 달성",
-        "2027년 출시·2029년 CPO 턴키 공급 목표"
-      ],
-      "url": "https://www.news1.kr/industry/general-industry/6374513"
-    },
-    {
-      "scope": "weekly",
       "tag": "해외·패키징",
       "press": "디일렉",
       "time": "12/04",
@@ -873,19 +899,6 @@
     },
     {
       "scope": "weekly",
-      "tag": "조직·R&D",
-      "press": "ZDNet",
-      "time": "12/03",
-      "title": "SK하이닉스, 글로벌 거점·전담조직 신설…신규 임원 32명 선임",
-      "summary": [
-        "미래기술연구원 산하 '선행 R&D' 조직 신설",
-        "첨단 패키징 연구조직, 미래기술연구원으로 이관",
-        "미·일·대만 거점 및 빅테크 맞춤형 전담조직 구축"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261203131220"
-    },
-    {
-      "scope": "weekly",
       "tag": "해외",
       "press": "TrendForce(영문)",
       "time": "12/03",
@@ -896,19 +909,6 @@
         "장기계약 기반 클라우드·AI 인프라 수요 대응"
       ],
       "url": "https://www.trendforce.com/news/2026/12/03/news-micron-pretty-much-out-of-mobile-nand-pivots-to-ai-storage-as-rivals-push-ahead/"
-    },
-    {
-      "scope": "weekly",
-      "tag": "공정·소재",
-      "press": "ZDNet",
-      "time": "12/02",
-      "title": "OCI, SK실트론에 반도체용 폴리실리콘 8065억원 공급",
-      "summary": [
-        "2029~2034년 6년간 8065억원 규모 웨이퍼 원료 장기공급",
-        "2028년 만료 기존 계약도 6034억→6319억원으로 증액 조정",
-        "군산공장 연 4700톤 생산…국내 유일 반도체용 폴리실리콘"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261202140555"
     }
   ],
   "ticker": [
