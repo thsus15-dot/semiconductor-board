@@ -1,6 +1,6 @@
 {
   "newsUpdatedAt": "2026-12-10T08:27:17+09:00",
-  "jobsUpdatedAt": "2026-12-09T08:30:40+09:00",
+  "jobsUpdatedAt": "2026-12-10T08:31:14+09:00",
   "sample": false,
   "jobs": [
     {
@@ -712,6 +712,21 @@
       "deadline": "2026-12-13",
       "url": "https://linkareer.com/activity/369075",
       "added": "2026-12-09"
+    },
+    {
+      "company": "온세미컨덕터코리아",
+      "title": "Product Engineer for Korea PSG",
+      "category": "공정/소자",
+      "majors": [
+        "전자전기",
+        "재료",
+        "화학"
+      ],
+      "location": "경기 부천시 원미구",
+      "experience": "신입 (학력무관)",
+      "deadline": "상시",
+      "url": "https://linkareer.com/activity/370122",
+      "added": "2026-12-10"
     }
   ],
   "news": [
