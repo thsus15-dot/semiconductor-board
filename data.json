@@ -1,5 +1,5 @@
 {
-  "newsUpdatedAt": "2026-12-10T08:27:17+09:00",
+  "newsUpdatedAt": "2026-12-11T08:27:36+09:00",
   "jobsUpdatedAt": "2026-12-10T08:31:14+09:00",
   "sample": false,
   "jobs": [
@@ -734,30 +734,95 @@
       "scope": "daily",
       "tag": "해외",
       "press": "TrendForce(영문)",
-      "time": "12/09",
-      "title": "라피더스, 엔비디아와 협력…디지털 트윈 기반 자율 팹 구축 추진",
+      "time": "12/10",
+      "title": "브로드컴, FY2027 AI 반도체 매출 전망 1,250억 달러 상향",
       "summary": [
-        "라피더스, 엔비디아 AI 기술로 치토세 팹 가상화·공정 시뮬레이션",
-        "제조 시뮬레이션·디지털 트윈 통합 플랫폼 DREAM 추진",
-        "세미콘 재팬 2026서 공개…칩 생산 가속 및 자율 팹 목표"
+        "FY27 AI 반도체 매출 전망 1,150억→1,250억 달러 상향",
+        "4분기 AI 매출 223억 달러(245%↑)…총매출 354.4억 달러",
+        "1분기 AI 매출 260억 달러·총매출 약 387억 달러 가이던스"
       ],
-      "url": "https://www.trendforce.com/news/2026/12/09/news-rapidus-teams-up-with-nvidia-to-accelerate-chip-production-eyes-autonomous-fabs-with-digital-twins/"
+      "url": "https://www.trendforce.com/news/2026/12/10/news-broadcom-lifts-fy2027-ai-revenue-outlook-to-125b-eyes-5-xpus-for-four-customers-in-fy2028/"
     },
     {
       "scope": "daily",
       "tag": "해외",
       "press": "TrendForce(영문)",
-      "time": "12/09",
-      "title": "TSMC·삼성, 美 수출 허가 지연에 중국 4·5나노 차량용 칩 프로젝트 중단 보도",
+      "time": "12/10",
+      "title": "미 의회 국방수권법 하원 표결 임박…블랙웰 대중 금지·ASML 규제 강화",
       "summary": [
-        "美 수출통제 심화로 TSMC·삼성, 중국 4·5나노 차량용 칩 중단 보도",
-        "개발 중 칩부터 테이프아웃·패키징·테스트 단계 제품까지 영향",
-        "美 라이선스 심사 적체로 중국 스마트카 칩 공급 차질 우려"
+        "미 2027 회계연도 NDAA에 대중 AI칩·장비 수출통제 3개 법안 포함",
+        "AI Overwatch·Chip Security·MATCH 법안 상·하원 동일 반영",
+        "첨단 AI 칩·해외 컴퓨팅·ASML 등 장비 대중 규제 강화 추진"
       ],
-      "url": "https://www.trendforce.com/news/2026/12/09/news-tsmc-samsung-reportedly-pause-chinese-4nm-5nm-auto-chip-projects-as-u-s-license-backlog-mounts/"
+      "url": "https://www.trendforce.com/news/2026/12/10/news-u-s-ndaa-heads-for-house-vote-eyes-18-month-blackwell-ban-on-china-and-tighter-curbs-on-asml/"
     },
     {
       "scope": "daily",
+      "tag": "정책·팹리스",
+      "press": "산업통상부",
+      "time": "12/10",
+      "title": "공공기관, 국산 반도체 ‘퍼스트 펭귄’된다",
+      "summary": [
+        "산업부 소관 공공기관 19곳·전문연 17곳 국산 반도체 구매 동참",
+        "2030년 100개 공공기관 확대 목표…공공구매 활성화 방안 발표",
+        "국산 반도체 우선구매 근거 담은 반도체특별법 개정 추진"
+      ],
+      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172520/view?mno=&pageIndex=1"
+    },
+    {
+      "scope": "daily",
+      "tag": "소재·공정",
+      "press": "서울경제",
+      "time": "12/10",
+      "title": "[단독]‘日 독점’ 반도체 유리병…SK하이닉스가 국산화",
+      "summary": [
+        "전량 일본 의존 노광공정 시너용 ESH 유리 용기 시제품 시험 돌입",
+        "사내 벤처 분사 스타트업 올도완과 개발…내년 1분기 적용 추진",
+        "감광액 용기 이어 시너용까지 확대…불순물 용출 막는 고순도 소재"
+      ],
+      "url": "https://www.sedaily.com/article/20125335"
+    },
+    {
+      "scope": "daily",
+      "tag": "첨단패키징",
+      "press": "디일렉",
+      "time": "12/10",
+      "title": "'EUV 레이저 강자' 트럼프, 광패키징 시장 정조준",
+      "summary": [
+        "독일 트럼프, 광패키징(CPO)·합성 다이아몬드 패키징 진출 발표",
+        "레이저 기반 광엔진 유리 부품 자동화·다중 광섬유 동시 정렬 개발",
+        "초단펄스 레이저로 다이아몬드 인터포저 원리 검증…공정 최적화"
+      ],
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66662"
+    },
+    {
+      "scope": "daily",
+      "tag": "첨단패키징",
+      "press": "블로터",
+      "time": "12/10",
+      "title": "첨단 패키징으로 'TSMC 대체' 노리는 인텔…삼성 파운드리에 유탄",
+      "summary": [
+        "인텔, 내년 하반기 차세대 패키징 EMIB-T 적용 제품 양산 확대",
+        "실리콘 브리지에 TSV 적용해 전력 전달 경로 단축·손실 저감",
+        "TSMC 병목 속 대체 공급처 부상…삼성 턴키 수주 경쟁 변수"
+      ],
+      "url": "https://www.bloter.net/news/articleView.html?idxno=680946"
+    },
+    {
+      "scope": "daily",
+      "tag": "AI·설계",
+      "press": "ZDNet",
+      "time": "12/10",
+      "title": "파네시아, 美 OSS와 CXL 스위치 트레이 공동 개발",
+      "summary": [
+        "美 원스톱시스템즈(OSS)와 PCIe 6.4-CXL 3.2 스위치 트레이 개발",
+        "단일 칩으로 CXL·PCIe 동시 지원…랙 단위 메모리 확장 구현",
+        "AI 데이터센터용 CXL 어플라이언스 구축·GPU 고속 연결 공략"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261210144816"
+    },
+    {
+      "scope": "weekly",
       "tag": "첨단패키징",
       "press": "디일렉",
       "time": "12/09",
@@ -768,58 +833,6 @@
         "용인·청주 증설에 따른 2027년 이후 웨이퍼 생산 증가 선제 대응"
       ],
       "url": "https://www.thelec.kr/news/articleView.html?idxno=66621"
-    },
-    {
-      "scope": "daily",
-      "tag": "첨단패키징",
-      "press": "시사저널e",
-      "time": "12/09",
-      "title": "[단독] 삼성전자, 차세대 HBM ‘4단+4단’으로 쌓는다···수율 확보 포석",
-      "summary": [
-        "차세대 3D AI 메모리 zHBM에 '4단+4단' 분할 적층 검토",
-        "하이브리드 카파 본딩(HCB)으로 4단 묶음 만든 뒤 재결합",
-        "고적층 시 접합 불량·검사 난도 낮춰 양산 수율 확보 전략"
-      ],
-      "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425655"
-    },
-    {
-      "scope": "daily",
-      "tag": "기판·패키징",
-      "press": "ZDNet",
-      "time": "12/09",
-      "title": "LG이노텍, 북미 빅테크에 PC CPU용 FC-BGA 공급",
-      "summary": [
-        "구미 드림팩토리서 3분기 PC CPU용 FC-BGA 양산 돌입",
-        "2022년 신사업 투자 발표 후 4년 반 만에 하이엔드 물량 확보",
-        "2027년 AI 서버용 FC-BGA 기판 양산 목표"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261209134655"
-    },
-    {
-      "scope": "daily",
-      "tag": "장비·시황",
-      "press": "디일렉",
-      "time": "12/09",
-      "title": "SEMI \"3분기 반도체 장비 매출액 488억달러...전년비 45% 상승\"",
-      "summary": [
-        "3분기 글로벌 장비 매출 488.4억달러…3개 분기 연속 최고치",
-        "중국 169.5억·대만 114.3억·한국 99.2억달러(96%↑)",
-        "AI·첨단 컴퓨팅 생산능력 확보 위한 제조사 투자 확대 영향"
-      ],
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66610"
-    },
-    {
-      "scope": "daily",
-      "tag": "공정·장비",
-      "press": "디일렉",
-      "time": "12/09",
-      "title": "칼자이즈 꺾은 이솔, 레이저텍 독점 EUV 마스크 검사기 도전",
-      "summary": [
-        "FST 자회사 이솔, 日 레이저텍 독점 EUV 마스크 검사기 도전",
-        "자체 개발 EUV 광원 적용…내년 말까지 검사 방식 검증 목표",
-        "마스크 리뷰기 수주 이어 양산용 검사기 상용화로 기술력 확대"
-      ],
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66499"
     },
     {
       "scope": "weekly",
@@ -846,6 +859,32 @@
         "용인 반도체산단 8400억원 하수재이용 민자사업 인허가 단축"
       ],
       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448649"
+    },
+    {
+      "scope": "weekly",
+      "tag": "기판·패키징",
+      "press": "ZDNet",
+      "time": "12/09",
+      "title": "LG이노텍, 북미 빅테크에 PC CPU용 FC-BGA 공급",
+      "summary": [
+        "구미 드림팩토리서 3분기 PC CPU용 FC-BGA 양산 돌입",
+        "2022년 신사업 투자 발표 후 4년 반 만에 하이엔드 물량 확보",
+        "2027년 AI 서버용 FC-BGA 기판 양산 목표"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261209134655"
+    },
+    {
+      "scope": "weekly",
+      "tag": "장비·시황",
+      "press": "디일렉",
+      "time": "12/09",
+      "title": "SEMI \"3분기 반도체 장비 매출액 488억달러...전년비 45% 상승\"",
+      "summary": [
+        "3분기 글로벌 장비 매출 488.4억달러…3개 분기 연속 최고치",
+        "중국 169.5억·대만 114.3억·한국 99.2억달러(96%↑)",
+        "AI·첨단 컴퓨팅 생산능력 확보 위한 제조사 투자 확대 영향"
+      ],
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66610"
     },
     {
       "scope": "weekly",
@@ -885,45 +924,6 @@
         "국내 주요 기판사 수익성 개선 등 소부장 낙수효과 확산"
       ],
       "url": "https://www.etnews.com/20261204000269"
-    },
-    {
-      "scope": "weekly",
-      "tag": "투자·낸드",
-      "press": "ZDNet",
-      "time": "12/05",
-      "title": "SK하이닉스 솔리다임, 美뉴욕 59조 낸드 공장 건설계획 철회",
-      "summary": [
-        "솔리다임, 美 뉴욕주 450억달러 낸드 팹 계획 철회",
-        "낸드 업황 둔화·中 다롄 공장 장비 반입 승인 지연 영향",
-        "유티카 부지 개발 옵션 만료…다롄 수익 기반 조달 차질"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261205120307"
-    },
-    {
-      "scope": "weekly",
-      "tag": "해외·패키징",
-      "press": "디일렉",
-      "time": "12/04",
-      "title": "인텔, 초대형 AI 반도체 패키지 생산 돌입",
-      "summary": [
-        "가로·세로 12cm(레티클 9배) 초대형 AI 패키지 초도 생산",
-        "메모리 3사 HBM 검증 완료…EMIB-T 내년부터 확대",
-        "AWS·MS·시스코 등 첨단 패키징 설계 수주 확보"
-      ],
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66414"
-    },
-    {
-      "scope": "weekly",
-      "tag": "해외",
-      "press": "TrendForce(영문)",
-      "time": "12/03",
-      "title": "마이크론, 모바일 낸드 사실상 철수…AI 데이터센터 SSD 집중",
-      "summary": [
-        "메로트라 CEO \"모바일 낸드 사업 사실상 철수\"",
-        "고수익·고성장 AI·데이터센터용 SSD에 역량 집중",
-        "장기계약 기반 클라우드·AI 인프라 수요 대응"
-      ],
-      "url": "https://www.trendforce.com/news/2026/12/03/news-micron-pretty-much-out-of-mobile-nand-pivots-to-ai-storage-as-rivals-push-ahead/"
     }
   ],
   "ticker": [
