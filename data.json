@@ -1,6 +1,6 @@
 {
   "newsUpdatedAt": "2026-12-11T08:27:36+09:00",
-  "jobsUpdatedAt": "2026-12-10T08:31:14+09:00",
+  "jobsUpdatedAt": "2026-12-11T08:30:27+09:00",
   "sample": false,
   "jobs": [
     {
@@ -395,20 +395,6 @@
       "added": "2026-12-01"
     },
     {
-      "company": "동성케미컬",
-      "title": "2027 IMPACT 신입사원 공채 — 연구/기술·생산",
-      "category": "공정/소자",
-      "majors": [
-        "화학",
-        "재료"
-      ],
-      "location": "서울·부산·전남 여수·울산",
-      "experience": "신입 (대졸 이상)",
-      "deadline": "2027-01-18",
-      "url": "https://linkareer.com/activity/363138",
-      "added": "2026-12-01"
-    },
-    {
       "company": "(주)비아트론",
       "title": "반도체장비 공정개발 신입or경력직 채용",
       "category": "공정/소자",
@@ -519,19 +505,6 @@
       "deadline": "2026-12-16",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745205",
       "added": "2026-12-04"
-    },
-    {
-      "company": "(주)아진엑스텍",
-      "title": "생산기술팀 사원 모집",
-      "category": "장비/설비",
-      "majors": [
-        "전자전기"
-      ],
-      "location": "경북 구미시",
-      "experience": "신입·경력 (고졸 이상)",
-      "deadline": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55428755",
-      "added": "2026-12-03"
     },
     {
       "company": "㈜네패스",
@@ -727,6 +700,34 @@
       "deadline": "상시",
       "url": "https://linkareer.com/activity/370122",
       "added": "2026-12-10"
+    },
+    {
+      "company": "에이에스엠엘코리아 유한회사",
+      "title": "CS Material Quality Engineer",
+      "category": "품질/테스트",
+      "majors": [
+        "재료",
+        "화학",
+        "전자전기"
+      ],
+      "location": "경기 화성시",
+      "experience": "신입·인턴·경력 1년↑ (대졸 이상)",
+      "deadline": "2026-12-18",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50493549",
+      "added": "2026-12-11"
+    },
+    {
+      "company": "(주)피델릭스",
+      "title": "[신입] DRAM Test Engineer 채용",
+      "category": "품질/테스트",
+      "majors": [
+        "전자전기"
+      ],
+      "location": "경기 성남시 분당구",
+      "experience": "신입 (대졸 이상)",
+      "deadline": "상시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55520444",
+      "added": "2026-12-11"
     }
   ],
   "news": [
