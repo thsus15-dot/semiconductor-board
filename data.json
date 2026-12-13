@@ -1,6 +1,6 @@
 {
   "newsUpdatedAt": "2026-12-14T08:27:29+09:00",
-  "jobsUpdatedAt": "2026-12-11T08:30:27+09:00",
+  "jobsUpdatedAt": "2026-12-14T08:36:03+09:00",
   "sample": false,
   "jobs": [
     {
@@ -728,6 +728,60 @@
       "deadline": "상시",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55520444",
       "added": "2026-12-11"
+    },
+    {
+      "company": "티이엠씨(주)",
+      "title": "공정기술 부문 신입 / 경력 채용",
+      "category": "공정/소자",
+      "majors": [
+        "화학",
+        "재료"
+      ],
+      "location": "충북 보은군",
+      "experience": "신입·경력 (대졸 이상)",
+      "deadline": "2027-01-10",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815000",
+      "added": "2026-12-14"
+    },
+    {
+      "company": "(주)퓨릿",
+      "title": "[한국알콜그룹] 퓨릿 12월 신입사원 채용",
+      "category": "공정/소자",
+      "majors": [
+        "화학",
+        "재료"
+      ],
+      "location": "경북 경주시",
+      "experience": "신입 (학력무관)",
+      "deadline": "2026-12-25",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808460",
+      "added": "2026-12-14"
+    },
+    {
+      "company": "(주)코세스",
+      "title": "[신입or경력] 반도체 설비 제어 프로그램 개발 (삼성1차협력사)",
+      "category": "장비/설비",
+      "majors": [
+        "전자전기"
+      ],
+      "location": "충남 아산시",
+      "experience": "경력무관 (초대졸 이상)",
+      "deadline": "2026-12-31",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55718875",
+      "added": "2026-12-14"
+    },
+    {
+      "company": "(주)아진엑스텍",
+      "title": "(주)아진엑스텍 기술지원 사원모집",
+      "category": "장비/설비",
+      "majors": [
+        "전자전기"
+      ],
+      "location": "경기 군포시",
+      "experience": "신입·경력 (초대졸 이상)",
+      "deadline": "2026-12-21",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55367140",
+      "added": "2026-12-14"
     }
   ],
   "news": [
