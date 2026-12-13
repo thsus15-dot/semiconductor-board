@@ -1,5 +1,5 @@
 {
-  "newsUpdatedAt": "2026-12-11T08:27:36+09:00",
+  "newsUpdatedAt": "2026-12-14T08:27:29+09:00",
   "jobsUpdatedAt": "2026-12-11T08:30:27+09:00",
   "sample": false,
   "jobs": [
@@ -734,18 +734,96 @@
     {
       "scope": "daily",
       "tag": "해외",
-      "press": "TrendForce(영문)",
-      "time": "12/10",
-      "title": "브로드컴, FY2027 AI 반도체 매출 전망 1,250억 달러 상향",
+      "press": "Tom's Hardware(영문)",
+      "time": "12/13",
+      "title": "화웨이, 64채널·4096비트 하이브리드 본딩 맞춤형 HBM 공개 예고",
       "summary": [
-        "FY27 AI 반도체 매출 전망 1,150억→1,250억 달러 상향",
-        "4분기 AI 매출 223억 달러(245%↑)…총매출 354.4억 달러",
-        "1분기 AI 매출 260억 달러·총매출 약 387억 달러 가이던스"
+        "2027년 2월 ISSCC 학회서 5단 웨이퍼-투-웨이퍼 본딩 HBM 발표",
+        "4096비트 인터페이스로 표준 HBM4 대비 대역폭 2배 확장 설계",
+        "낮은 전송속도로 대역폭 확보…대중 공정·메모리 제재 우회 목적"
       ],
-      "url": "https://www.trendforce.com/news/2026/12/10/news-broadcom-lifts-fy2027-ai-revenue-outlook-to-125b-eyes-5-xpus-for-four-customers-in-fy2028/"
+      "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits"
     },
     {
       "scope": "daily",
+      "tag": "해외",
+      "press": "Tom's Hardware(영문)",
+      "time": "12/13",
+      "title": "SMIC 공동창업자 \"중국 첨단 공정, TSMC 대비 5~6년 뒤처져\"",
+      "summary": [
+        "셰즈펑 SMIC 공동창업자, 미 장비 수출통제로 격차 확대 진단",
+        "한때 1년 격차에서 EUV 등 노광장비 부재로 5~6년 뒤처져",
+        "검사장비·EDA 설계툴·소재 등 복수 병목 현상 지적"
+      ],
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment"
+    },
+    {
+      "scope": "daily",
+      "tag": "장비·특허",
+      "press": "ZDNet",
+      "time": "12/14",
+      "title": "대법원, 코쿠사이 특허 1건 무효 확정...유진테크 '미소'",
+      "summary": [
+        "日 코쿠사이와 ALD 장비 특허분쟁 4건 중 3건서 유진테크 우위",
+        "대법원, 코쿠사이 '052 특허 무효 판결 불복 상고 기각 확정",
+        "앞서 '961 특허 대부분 무효·'644 특허 권리범위 축소 확정"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261214014520"
+    },
+    {
+      "scope": "daily",
+      "tag": "유리기판",
+      "press": "전자신문",
+      "time": "12/13",
+      "title": "브로드컴·日 토판 합작사, 반도체 유리기판 파일럿 라인 구축…삼성전기 경쟁 불가피",
+      "summary": [
+        "합작사 AST, 싱가포르 거점에 월 1만5000장 유리기판 라인 추진",
+        "내년 가동 목표…한·일 소부장 기업과 샘플 교환 및 성능 평가 중",
+        "브로드컴 공급망 두고 기존 협력사 삼성전기와 핵심 공급사 경쟁"
+      ],
+      "url": "https://www.etnews.com/20261213000087"
+    },
+    {
+      "scope": "daily",
+      "tag": "AI·투자",
+      "press": "ZDNet",
+      "time": "12/13",
+      "title": "삼성전자, K-팹리스 리벨리온에 2억달러 지분 투자 검토",
+      "summary": [
+        "AI NPU 팹리스 리벨리온에 삼성카탈리스트펀드 2억달러 투자 검토",
+        "외부 VC 1억달러 포함 총 3억달러 규모…기업가치 5조원 평가",
+        "내년 1분기 마무리 목표…비상장 국내 벤처 투자 중 역대 최대"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261213201725"
+    },
+    {
+      "scope": "daily",
+      "tag": "HBM·시황",
+      "press": "연합인포맥스",
+      "time": "12/13",
+      "title": "삼성전자, HBM 점유율 35%로 상승…SK하이닉스와 격차 9%p로 축소",
+      "summary": [
+        "3분기 글로벌 HBM 매출 점유율 SK하이닉스 44%·삼성 35%",
+        "양사 격차 전년 동기 33%p에서 1년 만에 9%p로 대폭 축소",
+        "카운터포인트 \"HBM4 출하 확대로 삼성전자 점유율 상승 지속\""
+      ],
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449343"
+    },
+    {
+      "scope": "daily",
+      "tag": "소재·기판",
+      "press": "매일경제",
+      "time": "12/13",
+      "title": "두산, 반도체 소재 영토 확장…실트론 이어 이번엔 유리기판",
+      "summary": [
+        "(주)두산, 정밀 유리 가공 기술 보유 업체에 소규모 투자 검토",
+        "SK실트론 70.6% 인수 계약에 이어 유리기판 사업 진출 타진",
+        "두산테스나·전자BG CCL과 반도체 소재·후공정 시너지 모색"
+      ],
+      "url": "https://www.mk.co.kr/news/business/12233024"
+    },
+    {
+      "scope": "weekly",
       "tag": "해외",
       "press": "TrendForce(영문)",
       "time": "12/10",
@@ -758,7 +836,7 @@
       "url": "https://www.trendforce.com/news/2026/12/10/news-u-s-ndaa-heads-for-house-vote-eyes-18-month-blackwell-ban-on-china-and-tighter-curbs-on-asml/"
     },
     {
-      "scope": "daily",
+      "scope": "weekly",
       "tag": "정책·팹리스",
       "press": "산업통상부",
       "time": "12/10",
@@ -771,20 +849,7 @@
       "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172520/view?mno=&pageIndex=1"
     },
     {
-      "scope": "daily",
-      "tag": "소재·공정",
-      "press": "서울경제",
-      "time": "12/10",
-      "title": "[단독]‘日 독점’ 반도체 유리병…SK하이닉스가 국산화",
-      "summary": [
-        "전량 일본 의존 노광공정 시너용 ESH 유리 용기 시제품 시험 돌입",
-        "사내 벤처 분사 스타트업 올도완과 개발…내년 1분기 적용 추진",
-        "감광액 용기 이어 시너용까지 확대…불순물 용출 막는 고순도 소재"
-      ],
-      "url": "https://www.sedaily.com/article/20125335"
-    },
-    {
-      "scope": "daily",
+      "scope": "weekly",
       "tag": "첨단패키징",
       "press": "디일렉",
       "time": "12/10",
@@ -797,69 +862,17 @@
       "url": "https://www.thelec.kr/news/articleView.html?idxno=66662"
     },
     {
-      "scope": "daily",
-      "tag": "첨단패키징",
-      "press": "블로터",
-      "time": "12/10",
-      "title": "첨단 패키징으로 'TSMC 대체' 노리는 인텔…삼성 파운드리에 유탄",
-      "summary": [
-        "인텔, 내년 하반기 차세대 패키징 EMIB-T 적용 제품 양산 확대",
-        "실리콘 브리지에 TSV 적용해 전력 전달 경로 단축·손실 저감",
-        "TSMC 병목 속 대체 공급처 부상…삼성 턴키 수주 경쟁 변수"
-      ],
-      "url": "https://www.bloter.net/news/articleView.html?idxno=680946"
-    },
-    {
-      "scope": "daily",
-      "tag": "AI·설계",
-      "press": "ZDNet",
-      "time": "12/10",
-      "title": "파네시아, 美 OSS와 CXL 스위치 트레이 공동 개발",
-      "summary": [
-        "美 원스톱시스템즈(OSS)와 PCIe 6.4-CXL 3.2 스위치 트레이 개발",
-        "단일 칩으로 CXL·PCIe 동시 지원…랙 단위 메모리 확장 구현",
-        "AI 데이터센터용 CXL 어플라이언스 구축·GPU 고속 연결 공략"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261210144816"
-    },
-    {
       "scope": "weekly",
-      "tag": "첨단패키징",
+      "tag": "장비·시황",
       "press": "디일렉",
       "time": "12/09",
-      "title": "SK하이닉스, 말레이시아 페낭에 대규모 후공정 거점 짓는다",
+      "title": "SEMI \"3분기 반도체 장비 매출액 488억달러...전년비 45% 상승\"",
       "summary": [
-        "말레이시아 페낭 약 10만평 부지에 범용 메모리 후공정 거점 낙점",
-        "패키징·테스트·모듈 조립 라인 구축…美·中 외 제3국 첫 진출",
-        "용인·청주 증설에 따른 2027년 이후 웨이퍼 생산 증가 선제 대응"
+        "3분기 글로벌 장비 매출 488.4억달러…3개 분기 연속 최고치",
+        "중국 169.5억·대만 114.3억·한국 99.2억달러(96%↑)",
+        "AI·첨단 컴퓨팅 생산능력 확보 위한 제조사 투자 확대 영향"
       ],
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66621"
-    },
-    {
-      "scope": "weekly",
-      "tag": "M&A·냉각",
-      "press": "서울경제",
-      "time": "12/09",
-      "title": "삼성전자, 미국 모덱서스 19조 원에 인수…역대 최대 M&A",
-      "summary": [
-        "삼성전자, 美 데이터센터 공조업체 모덱서스 19조원 인수",
-        "지분 100% 144.6억달러 현금 취득…하만 이후 최대 규모",
-        "주총·기업결합 심사 거쳐 내년 3분기 인수 마무리 계획"
-      ],
-      "url": "https://www.sedaily.com/article/20124433"
-    },
-    {
-      "scope": "weekly",
-      "tag": "정책·투자",
-      "press": "연합인포맥스",
-      "time": "12/09",
-      "title": "정부, 16.4조 AI·반도체 기업투자 속도전…입주·전력 애로 해소",
-      "summary": [
-        "정부, AI·반도체 등 16.4조원 기업투자 지원방안 발표",
-        "DB하이텍 음성 전력반도체 파운드리 1.5조 용수 지원",
-        "용인 반도체산단 8400억원 하수재이용 민자사업 인허가 단축"
-      ],
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448649"
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66610"
     },
     {
       "scope": "weekly",
@@ -876,16 +889,16 @@
     },
     {
       "scope": "weekly",
-      "tag": "장비·시황",
-      "press": "디일렉",
+      "tag": "정책·투자",
+      "press": "연합인포맥스",
       "time": "12/09",
-      "title": "SEMI \"3분기 반도체 장비 매출액 488억달러...전년비 45% 상승\"",
+      "title": "정부, 16.4조 AI·반도체 기업투자 속도전…입주·전력 애로 해소",
       "summary": [
-        "3분기 글로벌 장비 매출 488.4억달러…3개 분기 연속 최고치",
-        "중국 169.5억·대만 114.3억·한국 99.2억달러(96%↑)",
-        "AI·첨단 컴퓨팅 생산능력 확보 위한 제조사 투자 확대 영향"
+        "정부, AI·반도체 등 16.4조원 기업투자 지원방안 발표",
+        "DB하이텍 음성 전력반도체 파운드리 1.5조 용수 지원",
+        "용인 반도체산단 8400억원 하수재이용 민자사업 인허가 단축"
       ],
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66610"
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448649"
     },
     {
       "scope": "weekly",
@@ -912,19 +925,6 @@
         "메모리 수급 불균형 지속으로 견조한 단가 흐름 예상"
       ],
       "url": "https://www.sedaily.com/article/20123222"
-    },
-    {
-      "scope": "weekly",
-      "tag": "기판·패키징",
-      "press": "전자신문",
-      "time": "12/06",
-      "title": "삼성·SK하닉, 범용 메모리 기판값 올린다…낙수효과 확산",
-      "summary": [
-        "삼성, DDR5 패키지 기판 단가 15% 안팎 인상 합의",
-        "SK하이닉스도 인상 협의…FC-BGA 투자 쏠림에 품귀",
-        "국내 주요 기판사 수익성 개선 등 소부장 낙수효과 확산"
-      ],
-      "url": "https://www.etnews.com/20261204000269"
     }
   ],
   "ticker": [
