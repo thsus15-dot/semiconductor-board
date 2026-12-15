@@ -1,6 +1,6 @@
 {
   "newsUpdatedAt": "2026-12-16T08:27:25+09:00",
-  "jobsUpdatedAt": "2026-12-15T08:31:22+09:00",
+  "jobsUpdatedAt": "2026-12-16T08:30:53+09:00",
   "sample": false,
   "jobs": [
     {
@@ -782,6 +782,34 @@
       "deadline": "2026-12-21",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55367140",
       "added": "2026-12-14"
+    },
+    {
+      "company": "(주)유피케미칼",
+      "title": "(주)유피케미칼 각 부문별 신입/경력 사원 공개채용",
+      "category": "공정/소자",
+      "majors": [
+        "화학",
+        "재료"
+      ],
+      "location": "경기 평택시",
+      "experience": "신입·경력 (대졸 이상)",
+      "deadline": "2026-12-18",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55782123",
+      "added": "2026-12-16"
+    },
+    {
+      "company": "한양디지텍㈜",
+      "title": "[반도체 중견기업] 기구개발그룹 신규인력 채용",
+      "category": "장비/설비",
+      "majors": [
+        "전자전기",
+        "재료"
+      ],
+      "location": "경기 화성시",
+      "experience": "신입 (초대졸 이상)",
+      "deadline": "2027-01-10",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819196",
+      "added": "2026-12-16"
     }
   ],
   "news": [
