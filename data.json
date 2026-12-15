@@ -1,5 +1,5 @@
 {
-  "newsUpdatedAt": "2026-12-15T08:27:32+09:00",
+  "newsUpdatedAt": "2026-12-16T08:27:25+09:00",
   "jobsUpdatedAt": "2026-12-15T08:31:22+09:00",
   "sample": false,
   "jobs": [
@@ -788,41 +788,41 @@
     {
       "scope": "daily",
       "tag": "해외",
-      "press": "Tom's Hardware(영문)",
-      "time": "12/13",
-      "title": "화웨이, 64채널·4096비트 하이브리드 본딩 맞춤형 HBM 공개 예고",
+      "press": "TrendForce(영문)",
+      "time": "12/15",
+      "title": "美 후면전력공급(BSPDN) 수출통제 15일 발효…TSMC A16 EDA 접근 우려",
       "summary": [
-        "2027년 2월 ISSCC 학회서 5단 웨이퍼-투-웨이퍼 본딩 HBM 발표",
-        "4096비트 인터페이스로 표준 HBM4 대비 대역폭 2배 확장 설계",
-        "낮은 전송속도로 대역폭 확보…대중 공정·메모리 제재 우회 목적"
+        "미 BIS, 15일부터 BSPDN 설계·제조 SW·기술 수출허가제 시행",
+        "대만·이스라엘 STA 허가 예외 배제…TSMC A16용 미 EDA 조달 변수",
+        "인텔 아일랜드 팹은 예외 적용되나 이스라엘 18A 공정은 개별 허가 필요"
       ],
-      "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits"
+      "url": "https://www.trendforce.com/news/2026/12/15/news-u-s-backside-power-delivery-export-curbs-take-effect-dec-15-raising-eda-access-concerns-for-tsmc-a16/"
     },
     {
       "scope": "daily",
       "tag": "해외",
-      "press": "Tom's Hardware(영문)",
-      "time": "12/13",
-      "title": "SMIC 공동창업자 \"중국 첨단 공정, TSMC 대비 5~6년 뒤처져\"",
+      "press": "TrendForce(영문)",
+      "time": "12/15",
+      "title": "엔비디아, RTX 프로 5000 등 대중 수출규제 준수 AI 칩 출하 중단 보도",
       "summary": [
-        "셰즈펑 SMIC 공동창업자, 미 장비 수출통제로 격차 확대 진단",
-        "한때 1년 격차에서 EUV 등 노광장비 부재로 5~6년 뒤처져",
-        "검사장비·EDA 설계툴·소재 등 복수 병목 현상 지적"
+        "로이터 \"엔비디아, L20·RTX 프로 5000 등 4종 대중 출하 중단\"",
+        "앞서 10-Q 공시서 H200 대중 출하 중단 및 후속칩 허가 미추진 밝혀",
+        "중국 빅테크 주문 600만장 넘은 RTX 프로 5500 조달 차질 우려"
       ],
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment"
+      "url": "https://www.trendforce.com/news/2026/12/15/news-nvidia-reportedly-halts-shipments-of-export-compliant-ai-chips-to-china-including-rtx-pro-5000/"
     },
     {
       "scope": "daily",
-      "tag": "HBM·패키징",
-      "press": "서울경제",
-      "time": "12/14",
-      "title": "[단독] 삼성전자, HBM4E 내년 3월 양산…공급도 늘린다",
+      "tag": "기판·패키징",
+      "press": "ZDNet",
+      "time": "12/15",
+      "title": "LG이노텍, 반도체기판에 3조 투자…FC-BGA는 2.3조",
       "summary": [
-        "엔비디아 '베라 루빈 울트라' 맞춰 HBM4E 양산 내년 3월로 단축",
-        "12단 48GB 용량·최대 16Gbps 속도…기존 HBM4 대비 33%↑",
-        "평택 P4 페이즈3 개소 등 생산능력 확대…HBM 1위 탈환 추진"
+        "2030년까지 반도체 기판 3조원 투자…FC-BGA에 2조3000억원 배정",
+        "2029년까지 국내 1.1조·베트남 1.2조 투입해 FC-BGA 거점 이원화",
+        "2028년까지 AI 가속기·서버용 고다층·대면적 하이엔드 기판 시장 진입"
       ],
-      "url": "https://www.sedaily.com/article/20126467"
+      "url": "https://zdnet.co.kr/view/?no=20261215172527"
     },
     {
       "scope": "daily",
@@ -839,6 +839,45 @@
     },
     {
       "scope": "daily",
+      "tag": "후공정·M&A",
+      "press": "ZDNet",
+      "time": "12/15",
+      "title": "AP시스템, '메모리 후공정' 우익반도체 인수...900억원",
+      "summary": [
+        "우익반도체 지분 69.23% 900억 인수…제이앤PE와 100% 공동인수",
+        "서버용 메모리 모듈·데이터센터 SSD 실장·조립·검사 후공정 사업 추가",
+        "2027년 1월 14일 거래 종결 예정…장비 중심에서 AI 메모리 모듈로 확장"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261215165611"
+    },
+    {
+      "scope": "daily",
+      "tag": "정책·산단",
+      "press": "ZDNet",
+      "time": "12/15",
+      "title": "'호남권 반도체 국가산단 조성안' 국무회의 의결...산단부지 188만평 늘어",
+      "summary": [
+        "15일 국무회의서 호남권 반도체 첨단 국가산단 조성안 의결…예타 면제 추진",
+        "총 438만평 규모로 기존 250만평 대비 188만평 확대…인허가 패스트트랙",
+        "공항부지 269만평에 반도체 팹·필수시설, 확장부지 169만평에 협력사 배치"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261215160109"
+    },
+    {
+      "scope": "daily",
+      "tag": "HBM·패키징",
+      "press": "서울경제",
+      "time": "12/14",
+      "title": "[단독] 삼성전자, HBM4E 내년 3월 양산…공급도 늘린다",
+      "summary": [
+        "엔비디아 '베라 루빈 울트라' 맞춰 HBM4E 양산 내년 3월로 단축",
+        "12단 48GB 용량·최대 16Gbps 속도…기존 HBM4 대비 33%↑",
+        "평택 P4 페이즈3 개소 등 생산능력 확대…HBM 1위 탈환 추진"
+      ],
+      "url": "https://www.sedaily.com/article/20126467"
+    },
+    {
+      "scope": "weekly",
       "tag": "정책·클러스터",
       "press": "산업통상부",
       "time": "12/14",
@@ -851,7 +890,7 @@
       "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172537/view?mno=&pageIndex=1"
     },
     {
-      "scope": "daily",
+      "scope": "weekly",
       "tag": "시황·수출",
       "press": "ZDNet",
       "time": "12/14",
@@ -864,7 +903,7 @@
       "url": "https://zdnet.co.kr/view/?no=20261214110130"
     },
     {
-      "scope": "daily",
+      "scope": "weekly",
       "tag": "파운드리",
       "press": "서울경제",
       "time": "12/14",
@@ -892,15 +931,15 @@
     {
       "scope": "weekly",
       "tag": "해외",
-      "press": "TrendForce(영문)",
-      "time": "12/10",
-      "title": "미 의회 국방수권법 하원 표결 임박…블랙웰 대중 금지·ASML 규제 강화",
+      "press": "Tom's Hardware(영문)",
+      "time": "12/13",
+      "title": "화웨이, 64채널·4096비트 하이브리드 본딩 맞춤형 HBM 공개 예고",
       "summary": [
-        "미 2027 회계연도 NDAA에 대중 AI칩·장비 수출통제 3개 법안 포함",
-        "AI Overwatch·Chip Security·MATCH 법안 상·하원 동일 반영",
-        "첨단 AI 칩·해외 컴퓨팅·ASML 등 장비 대중 규제 강화 추진"
+        "2027년 2월 ISSCC 학회서 5단 웨이퍼-투-웨이퍼 본딩 HBM 발표",
+        "4096비트 인터페이스로 표준 HBM4 대비 대역폭 2배 확장 설계",
+        "낮은 전송속도로 대역폭 확보…대중 공정·메모리 제재 우회 목적"
       ],
-      "url": "https://www.trendforce.com/news/2026/12/10/news-u-s-ndaa-heads-for-house-vote-eyes-18-month-blackwell-ban-on-china-and-tighter-curbs-on-asml/"
+      "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits"
     },
     {
       "scope": "weekly",
@@ -940,45 +979,6 @@
         "AI·첨단 컴퓨팅 생산능력 확보 위한 제조사 투자 확대 영향"
       ],
       "url": "https://www.thelec.kr/news/articleView.html?idxno=66610"
-    },
-    {
-      "scope": "weekly",
-      "tag": "기판·패키징",
-      "press": "ZDNet",
-      "time": "12/09",
-      "title": "LG이노텍, 북미 빅테크에 PC CPU용 FC-BGA 공급",
-      "summary": [
-        "구미 드림팩토리서 3분기 PC CPU용 FC-BGA 양산 돌입",
-        "2022년 신사업 투자 발표 후 4년 반 만에 하이엔드 물량 확보",
-        "2027년 AI 서버용 FC-BGA 기판 양산 목표"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261209134655"
-    },
-    {
-      "scope": "weekly",
-      "tag": "정책·투자",
-      "press": "연합인포맥스",
-      "time": "12/09",
-      "title": "정부, 16.4조 AI·반도체 기업투자 속도전…입주·전력 애로 해소",
-      "summary": [
-        "정부, AI·반도체 등 16.4조원 기업투자 지원방안 발표",
-        "DB하이텍 음성 전력반도체 파운드리 1.5조 용수 지원",
-        "용인 반도체산단 8400억원 하수재이용 민자사업 인허가 단축"
-      ],
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448649"
-    },
-    {
-      "scope": "weekly",
-      "tag": "기판·패키징",
-      "press": "뉴시스",
-      "time": "12/08",
-      "title": "엔비디아, 남의 공장 짓는 돈까지 댄다…한·대만·일 기판 공장 지원",
-      "summary": [
-        "엔비디아, 한·대만·일 기판 협력사에 증설 자금 선제 지원",
-        "삼성전기·이비덴·유니마이크론과 3년간 생산능력 2.5배 확대",
-        "5년 이상 장기 조달 계획 통해 AI GPU 기판 공급난 해소"
-      ],
-      "url": "https://www.newsis.com/view/NISX20261208_0003900730"
     }
   ],
   "ticker": [
