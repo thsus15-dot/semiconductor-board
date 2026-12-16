@@ -1,6 +1,6 @@
 {
   "newsUpdatedAt": "2026-12-17T08:27:19+09:00",
-  "jobsUpdatedAt": "2026-12-16T08:30:53+09:00",
+  "jobsUpdatedAt": "2026-12-17T08:30:49+09:00",
   "sample": false,
   "jobs": [
     {
@@ -810,6 +810,75 @@
       "deadline": "2027-01-10",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819196",
       "added": "2026-12-16"
+    },
+    {
+      "company": "(주)솔머티리얼즈",
+      "title": "[㈜한솔케미칼 자회사] 공정엔지니어 채용",
+      "category": "공정/소자",
+      "majors": [
+        "화학",
+        "재료"
+      ],
+      "location": "충북 청주시 청원구",
+      "experience": "신입·경력 (고졸 이상)",
+      "deadline": "2026-12-20",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55620213",
+      "added": "2026-12-17"
+    },
+    {
+      "company": "블루닷(주)",
+      "title": "디지털 회로설계(RTL) 엔지니어 [신입]",
+      "category": "회로설계",
+      "majors": [
+        "전자전기"
+      ],
+      "location": "서울 강남구",
+      "experience": "신입 (대졸 이상)",
+      "deadline": "2027-01-15",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55855125",
+      "added": "2026-12-17"
+    },
+    {
+      "company": "현대케피코",
+      "title": "2027년 상반기 신입 채용 — 제어기·전력변환 회로개발·공정/생산기술",
+      "category": "회로설계",
+      "majors": [
+        "전자전기",
+        "재료"
+      ],
+      "location": "경기 군포시",
+      "experience": "신입 (대졸 이상)",
+      "deadline": "2026-12-20",
+      "url": "https://linkareer.com/activity/368966",
+      "added": "2026-12-17"
+    },
+    {
+      "company": "한국에너지기술연구원",
+      "title": "2026년도 제3차 신규직원 채용(연구직) — 화학공정·전력변환·수소에너지",
+      "category": "공정/소자",
+      "majors": [
+        "화학",
+        "재료",
+        "전자전기"
+      ],
+      "location": "대전 유성구",
+      "experience": "신입 (석사 이상)",
+      "deadline": "2026-12-28",
+      "url": "https://linkareer.com/activity/370565",
+      "added": "2026-12-17"
+    },
+    {
+      "company": "KC이노베이션",
+      "title": "[신입/경력] CS 담당(청주) — Scrubber 장비 유지보수",
+      "category": "장비/설비",
+      "majors": [
+        "전자전기"
+      ],
+      "location": "충북 청주시 흥덕구",
+      "experience": "신입·경력 (고졸 이상)",
+      "deadline": "상시",
+      "url": "https://linkareer.com/activity/363597",
+      "added": "2026-12-17"
     }
   ],
   "news": [
