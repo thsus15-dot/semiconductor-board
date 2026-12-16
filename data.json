@@ -1,5 +1,5 @@
 {
-  "newsUpdatedAt": "2026-12-16T08:27:25+09:00",
+  "newsUpdatedAt": "2026-12-17T08:27:19+09:00",
   "jobsUpdatedAt": "2026-12-16T08:30:53+09:00",
   "sample": false,
   "jobs": [
@@ -817,30 +817,95 @@
       "scope": "daily",
       "tag": "해외",
       "press": "TrendForce(영문)",
-      "time": "12/15",
-      "title": "美 후면전력공급(BSPDN) 수출통제 15일 발효…TSMC A16 EDA 접근 우려",
+      "time": "12/16",
+      "title": "인텔 차세대 '노바 레이크', TSMC N2P 공정 의존 확대 보도…18A-P 채택 의문",
       "summary": [
-        "미 BIS, 15일부터 BSPDN 설계·제조 SW·기술 수출허가제 시행",
-        "대만·이스라엘 STA 허가 예외 배제…TSMC A16용 미 EDA 조달 변수",
-        "인텔 아일랜드 팹은 예외 적용되나 이스라엘 18A 공정은 개별 허가 필요"
+        "인텔 노바 레이크 컴퓨트 타일 대부분 TSMC N2P 공정 활용 보도",
+        "당초 80~90% 자체 생산 계획서 축소…18A-P 적용 범위 불확실",
+        "허브·그래픽 타일은 인텔 18A·14A와 TSMC N3E·N2P 혼용 전망"
       ],
-      "url": "https://www.trendforce.com/news/2026/12/15/news-u-s-backside-power-delivery-export-curbs-take-effect-dec-15-raising-eda-access-concerns-for-tsmc-a16/"
+      "url": "https://www.trendforce.com/news/2026/12/16/news-intels-nova-lake-reportedly-relies-more-on-tsmcs-n2p-than-expected-raising-questions-over-18a-p/"
     },
     {
       "scope": "daily",
-      "tag": "해외",
-      "press": "TrendForce(영문)",
-      "time": "12/15",
-      "title": "엔비디아, RTX 프로 5000 등 대중 수출규제 준수 AI 칩 출하 중단 보도",
+      "tag": "해외·메모리",
+      "press": "ZDNet",
+      "time": "12/17",
+      "title": "애플·마이크론, 11조원 규모 협력…美서 첨단 D램 양산",
       "summary": [
-        "로이터 \"엔비디아, L20·RTX 프로 5000 등 4종 대중 출하 중단\"",
-        "앞서 10-Q 공시서 H200 대중 출하 중단 및 후속칩 허가 미추진 밝혀",
-        "중국 빅테크 주문 600만장 넘은 RTX 프로 5500 조달 차질 우려"
+        "애플 자체 5G 모뎀용 LPDDR5X, 마이크론 美 버지니아 팹서 조달",
+        "85억달러 규모 협력…1α(13~14nm) 공정 기반 2028년 양산 예정",
+        "마이크론, 매너서스 공장 증설에 10억달러 이상 추가 투자 계획"
       ],
-      "url": "https://www.trendforce.com/news/2026/12/15/news-nvidia-reportedly-halts-shipments-of-export-compliant-ai-chips-to-china-including-rtx-pro-5000/"
+      "url": "https://zdnet.co.kr/view/?no=20261217074948"
     },
     {
       "scope": "daily",
+      "tag": "투자·파운드리",
+      "press": "ZDNet",
+      "time": "12/17",
+      "title": "\"삼성전자, 美텍사스 반도체 투자 50조→180조원 확대\"",
+      "summary": [
+        "테일러에 2nm 이하 첨단 팹 3곳 추가 건설…총 투자 최대 1330억달러",
+        "신규 팹서 차세대 로직 반도체와 HBM용 베이스다이 생산 예정",
+        "테일러 1공장은 2027년 양산 목표·2공장은 2030년 가동 목표 건설 중"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261217022111"
+    },
+    {
+      "scope": "daily",
+      "tag": "장비·공정",
+      "press": "ZDNet",
+      "time": "12/17",
+      "title": "테스, 플라스마 건식세정장비 내년 본격 양산",
+      "summary": [
+        "플라스마 기반 건식 세정장비 '스피카', 고객사 품질평가 마치고 내년 양산",
+        "미세화·3D 적층 고도화로 습식 한계 부각…SiCN 등 선택적 식각 구현",
+        "후면 증착장비 '케이드'·PECVD '테트라'에 이어 양산 매출 확대"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261216152343"
+    },
+    {
+      "scope": "daily",
+      "tag": "첨단패키징",
+      "press": "ZDNet",
+      "time": "12/16",
+      "title": "韓·美, 차세대 HBM 하이브리드 본딩 '엇갈린' 전략 검토",
+      "summary": [
+        "삼성·SK 전면 도입 추진 vs 마이크론 '2-2-2-2' 부분 적용 검토",
+        "마이크론, 하이브리드 본딩 적용 8단 HBM 샘플 개발 후 내부 퀄 테스트",
+        "구리배선 정밀 정렬·세정·CMP 평탄화 등 고난도 공정 확보가 핵심 과제"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261216103312"
+    },
+    {
+      "scope": "daily",
+      "tag": "노광·장비",
+      "press": "디일렉",
+      "time": "12/16",
+      "title": "SK하이닉스, TSMC 주도 EUV 포토마스크 대형화 컨소시엄 합류",
+      "summary": [
+        "TSMC·ASML 주도 High-NA EUV용 대형 포토마스크 컨소시엄 참여",
+        "기존 6×6인치를 6×12인치로 2배 확대…생산성 향상·원가 절감 목표",
+        "2030년 블랭크마스크 확보·2031년 파일럿 라인·2033년 양산 목표"
+      ],
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66902"
+    },
+    {
+      "scope": "daily",
+      "tag": "해외·패키징",
+      "press": "ZDNet",
+      "time": "12/16",
+      "title": "ST마이크로, PIC어드밴스드 인수...\"실리콘 포토닉스 부문 강화\"",
+      "summary": [
+        "포르투갈 광 커넥티비티 기업 PIC어드밴스드 연내 인수 완료 예정",
+        "AI 데이터센터·인프라용 NPO·CPO 실리콘 포토닉스 및 첨단 패키징 강화",
+        "광자·전자집적회로(PIC·EIC) 설계와 전기광학 검증 역량 내재화"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261216171350"
+    },
+    {
+      "scope": "weekly",
       "tag": "기판·패키징",
       "press": "ZDNet",
       "time": "12/15",
@@ -853,33 +918,20 @@
       "url": "https://zdnet.co.kr/view/?no=20261215172527"
     },
     {
-      "scope": "daily",
-      "tag": "첨단패키징",
-      "press": "전자신문",
-      "time": "12/15",
-      "title": "日 닛케이 “SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획”",
-      "summary": [
-        "日 미야기현에 수천억 엔 규모 패키징·테스트 공장 신설 추진",
-        "TEL 등 현지 소부장·도호쿠대 산학연 인프라 인접 시너지 기대",
-        "도쿄 인근 R&D 거점 먼저 검토…정식 계약·정부 조율은 변수"
-      ],
-      "url": "https://www.etnews.com/20261215000019"
-    },
-    {
-      "scope": "daily",
-      "tag": "후공정·M&A",
+      "scope": "weekly",
+      "tag": "장비·시황",
       "press": "ZDNet",
       "time": "12/15",
-      "title": "AP시스템, '메모리 후공정' 우익반도체 인수...900억원",
+      "title": "\"올 세계 반도체 장비 매출 244조원\"…역대 최대치 경신",
       "summary": [
-        "우익반도체 지분 69.23% 900억 인수…제이앤PE와 100% 공동인수",
-        "서버용 메모리 모듈·데이터센터 SSD 실장·조립·검사 후공정 사업 추가",
-        "2027년 1월 14일 거래 종결 예정…장비 중심에서 AI 메모리 모듈로 확장"
+        "SEMI, 올해 글로벌 반도체 장비 매출 전년비 35.1%↑ 1820억달러 전망",
+        "D램 장비 65%·테스트 50.8%·조립패키징 25.8% 등 전 공정 동반 성장",
+        "2027년 2400억·2028년 2790억달러로 5년 연속 최고치 경신 예측"
       ],
-      "url": "https://zdnet.co.kr/view/?no=20261215165611"
+      "url": "https://zdnet.co.kr/view/?no=20261215163052"
     },
     {
-      "scope": "daily",
+      "scope": "weekly",
       "tag": "정책·산단",
       "press": "ZDNet",
       "time": "12/15",
@@ -892,17 +944,17 @@
       "url": "https://zdnet.co.kr/view/?no=20261215160109"
     },
     {
-      "scope": "daily",
-      "tag": "HBM·패키징",
-      "press": "서울경제",
-      "time": "12/14",
-      "title": "[단독] 삼성전자, HBM4E 내년 3월 양산…공급도 늘린다",
+      "scope": "weekly",
+      "tag": "후공정·M&A",
+      "press": "ZDNet",
+      "time": "12/15",
+      "title": "AP시스템, '메모리 후공정' 우익반도체 인수...900억원",
       "summary": [
-        "엔비디아 '베라 루빈 울트라' 맞춰 HBM4E 양산 내년 3월로 단축",
-        "12단 48GB 용량·최대 16Gbps 속도…기존 HBM4 대비 33%↑",
-        "평택 P4 페이즈3 개소 등 생산능력 확대…HBM 1위 탈환 추진"
+        "우익반도체 지분 69.23% 900억 인수…제이앤PE와 100% 공동인수",
+        "서버용 메모리 모듈·데이터센터 SSD 실장·조립·검사 후공정 사업 추가",
+        "2027년 1월 14일 거래 종결 예정…장비 중심에서 AI 메모리 모듈로 확장"
       ],
-      "url": "https://www.sedaily.com/article/20126467"
+      "url": "https://zdnet.co.kr/view/?no=20261215165611"
     },
     {
       "scope": "weekly",
@@ -932,19 +984,6 @@
     },
     {
       "scope": "weekly",
-      "tag": "파운드리",
-      "press": "서울경제",
-      "time": "12/14",
-      "title": "[단독] DB하이텍, 메타 AI글라스 공급망 뚫었다…5조 전력반도체 시장 공략",
-      "summary": [
-        "미 팹리스 오버로드랩스 통해 메타에 130nm BCD PMIC 샘플 공급",
-        "주력 BCD 공정에 차세대 비휘발성 Re램 접목해 저전력 구현",
-        "올 7월 시제품 시험 통과…내년 하반기 본격 양산 추진 전망"
-      ],
-      "url": "https://www.sedaily.com/article/20126498"
-    },
-    {
-      "scope": "weekly",
       "tag": "유리기판",
       "press": "전자신문",
       "time": "12/13",
@@ -968,45 +1007,6 @@
         "낮은 전송속도로 대역폭 확보…대중 공정·메모리 제재 우회 목적"
       ],
       "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits"
-    },
-    {
-      "scope": "weekly",
-      "tag": "정책·팹리스",
-      "press": "산업통상부",
-      "time": "12/10",
-      "title": "공공기관, 국산 반도체 ‘퍼스트 펭귄’된다",
-      "summary": [
-        "산업부 소관 공공기관 19곳·전문연 17곳 국산 반도체 구매 동참",
-        "2030년 100개 공공기관 확대 목표…공공구매 활성화 방안 발표",
-        "국산 반도체 우선구매 근거 담은 반도체특별법 개정 추진"
-      ],
-      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172520/view?mno=&pageIndex=1"
-    },
-    {
-      "scope": "weekly",
-      "tag": "첨단패키징",
-      "press": "디일렉",
-      "time": "12/10",
-      "title": "'EUV 레이저 강자' 트럼프, 광패키징 시장 정조준",
-      "summary": [
-        "독일 트럼프, 광패키징(CPO)·합성 다이아몬드 패키징 진출 발표",
-        "레이저 기반 광엔진 유리 부품 자동화·다중 광섬유 동시 정렬 개발",
-        "초단펄스 레이저로 다이아몬드 인터포저 원리 검증…공정 최적화"
-      ],
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66662"
-    },
-    {
-      "scope": "weekly",
-      "tag": "장비·시황",
-      "press": "디일렉",
-      "time": "12/09",
-      "title": "SEMI \"3분기 반도체 장비 매출액 488억달러...전년비 45% 상승\"",
-      "summary": [
-        "3분기 글로벌 장비 매출 488.4억달러…3개 분기 연속 최고치",
-        "중국 169.5억·대만 114.3억·한국 99.2억달러(96%↑)",
-        "AI·첨단 컴퓨팅 생산능력 확보 위한 제조사 투자 확대 영향"
-      ],
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66610"
     }
   ],
   "ticker": [
