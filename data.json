@@ -1,5 +1,5 @@
 {
-  "newsUpdatedAt": "2026-12-17T08:27:19+09:00",
+  "newsUpdatedAt": "2026-12-18T08:27:28+09:00",
   "jobsUpdatedAt": "2026-12-17T08:30:49+09:00",
   "sample": false,
   "jobs": [
@@ -884,29 +884,55 @@
   "news": [
     {
       "scope": "daily",
-      "tag": "해외",
-      "press": "TrendForce(영문)",
-      "time": "12/16",
-      "title": "인텔 차세대 '노바 레이크', TSMC N2P 공정 의존 확대 보도…18A-P 채택 의문",
+      "tag": "해외·패키징",
+      "press": "ZDNet",
+      "time": "12/18",
+      "title": "마이크론, 美에 첫 HBM 패키징 팹 구축…33.5조 투자",
       "summary": [
-        "인텔 노바 레이크 컴퓨트 타일 대부분 TSMC N2P 공정 활용 보도",
-        "당초 80~90% 자체 생산 계획서 축소…18A-P 적용 범위 불확실",
-        "허브·그래픽 타일은 인텔 18A·14A와 TSMC N3E·N2P 혼용 전망"
+        "뉴욕주 마시에 250억달러 투자…美 내 첫 첨단 HBM 패키징 팹",
+        "인근 클레이 D램 팹서 웨이퍼 생산 후 마시서 패키징 일괄 처리",
+        "울프스피드 팹 일부 임차해 2028년까지 시생산 라인·소재 공동개발"
       ],
-      "url": "https://www.trendforce.com/news/2026/12/16/news-intels-nova-lake-reportedly-relies-more-on-tsmcs-n2p-than-expected-raising-questions-over-18a-p/"
+      "url": "https://zdnet.co.kr/view/?no=20261218074044"
     },
     {
       "scope": "daily",
-      "tag": "해외·메모리",
+      "tag": "해외",
+      "press": "TrendForce(영문)",
+      "time": "12/17",
+      "title": "중국 CXMT, 통신장비업체 ZTE 지분 3% 약 3.4억 달러에 인수 추진",
+      "summary": [
+        "CXMT 홍콩 자회사, ZTE 신주 1억4800만주 26.4억홍콩달러에 인수",
+        "ZTE, 조달 자금 전액 컴퓨팅 제품 R&D 투입…중국 AI 공급망 결속 강화",
+        "ZTE 올해 1~9월 컴퓨팅 매출 전년비 70%↑…전체 매출의 38% 차지"
+      ],
+      "url": "https://www.trendforce.com/news/2026/12/17/news-cxmt-to-take-us340-million-stake-in-telecom-giant-zte-deepening-chinas-ai-supply-chain-ties/"
+    },
+    {
+      "scope": "daily",
+      "tag": "첨단패키징",
       "press": "ZDNet",
       "time": "12/17",
-      "title": "애플·마이크론, 11조원 규모 협력…美서 첨단 D램 양산",
+      "title": "SK하이닉스, 차세대 HBM 'STCO' 플랫폼 공개…AI 서비스별 최적 메모리 제시",
       "summary": [
-        "애플 자체 5G 모뎀용 LPDDR5X, 마이크론 美 버지니아 팹서 조달",
-        "85억달러 규모 협력…1α(13~14nm) 공정 기반 2028년 양산 예정",
-        "마이크론, 매너서스 공장 증설에 10억달러 이상 추가 투자 계획"
+        "IEDM 2026서 조지아공대·UCSD와 차세대 HBM 'STCO' 논문 발표",
+        "소자 설계 변수 입력 시 회로·HBM 거쳐 LLM 서버 성능·전력효율 산출",
+        "소자·회로 중심 DTCO 넘어 AI 시스템 전반 최적화하는 통합 플랫폼"
       ],
-      "url": "https://zdnet.co.kr/view/?no=20261217074948"
+      "url": "https://zdnet.co.kr/view/?no=20261217144651"
+    },
+    {
+      "scope": "daily",
+      "tag": "소부장·공정",
+      "press": "디일렉",
+      "time": "12/17",
+      "title": "삼성전자, 日호리바 MFC 대체품 찾는다…전 공정서 평가",
+      "summary": [
+        "세계 MFC 점유율 60% 日 호리바 공급 부족에 전 공정 대체품 평가 추진",
+        "SK하이닉스도 일본 본사에 구매 담당자 급파해 물량 공급 요청",
+        "장비업계 \"부품 중 MFC 가장 급박…내년 1월 장비 납기 차질 우려\""
+      ],
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66999"
     },
     {
       "scope": "daily",
@@ -933,45 +959,6 @@
         "후면 증착장비 '케이드'·PECVD '테트라'에 이어 양산 매출 확대"
       ],
       "url": "https://zdnet.co.kr/view/?no=20261216152343"
-    },
-    {
-      "scope": "daily",
-      "tag": "첨단패키징",
-      "press": "ZDNet",
-      "time": "12/16",
-      "title": "韓·美, 차세대 HBM 하이브리드 본딩 '엇갈린' 전략 검토",
-      "summary": [
-        "삼성·SK 전면 도입 추진 vs 마이크론 '2-2-2-2' 부분 적용 검토",
-        "마이크론, 하이브리드 본딩 적용 8단 HBM 샘플 개발 후 내부 퀄 테스트",
-        "구리배선 정밀 정렬·세정·CMP 평탄화 등 고난도 공정 확보가 핵심 과제"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261216103312"
-    },
-    {
-      "scope": "daily",
-      "tag": "노광·장비",
-      "press": "디일렉",
-      "time": "12/16",
-      "title": "SK하이닉스, TSMC 주도 EUV 포토마스크 대형화 컨소시엄 합류",
-      "summary": [
-        "TSMC·ASML 주도 High-NA EUV용 대형 포토마스크 컨소시엄 참여",
-        "기존 6×6인치를 6×12인치로 2배 확대…생산성 향상·원가 절감 목표",
-        "2030년 블랭크마스크 확보·2031년 파일럿 라인·2033년 양산 목표"
-      ],
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66902"
-    },
-    {
-      "scope": "daily",
-      "tag": "해외·패키징",
-      "press": "ZDNet",
-      "time": "12/16",
-      "title": "ST마이크로, PIC어드밴스드 인수...\"실리콘 포토닉스 부문 강화\"",
-      "summary": [
-        "포르투갈 광 커넥티비티 기업 PIC어드밴스드 연내 인수 완료 예정",
-        "AI 데이터센터·인프라용 NPO·CPO 실리콘 포토닉스 및 첨단 패키징 강화",
-        "광자·전자집적회로(PIC·EIC) 설계와 전기광학 검증 역량 내재화"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261216171350"
     },
     {
       "scope": "weekly",
