@@ -1,6 +1,6 @@
 {
   "newsUpdatedAt": "2026-12-18T08:27:28+09:00",
-  "jobsUpdatedAt": "2026-12-17T08:30:49+09:00",
+  "jobsUpdatedAt": "2026-12-18T08:31:10+09:00",
   "sample": false,
   "jobs": [
     {
@@ -879,6 +879,20 @@
       "deadline": "상시",
       "url": "https://linkareer.com/activity/363597",
       "added": "2026-12-17"
+    },
+    {
+      "company": "앰코테크놀로지코리아㈜",
+      "title": "[신입] 제조장비직(Maint), Equipment Solution (인천 송도)",
+      "category": "장비/설비",
+      "majors": [
+        "전자전기",
+        "재료"
+      ],
+      "location": "인천 연수구",
+      "experience": "신입 (초대졸 이상)",
+      "deadline": "2026-12-23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866655",
+      "added": "2026-12-18"
     }
   ],
   "news": [
