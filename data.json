@@ -1,6 +1,6 @@
 {
   "newsUpdatedAt": "2026-12-21T08:27:23+09:00",
-  "jobsUpdatedAt": "2026-12-18T08:31:10+09:00",
+  "jobsUpdatedAt": "2026-12-21T08:32:26+09:00",
   "sample": false,
   "jobs": [
     {
@@ -893,6 +893,61 @@
       "deadline": "2026-12-23",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866655",
       "added": "2026-12-18"
+    },
+    {
+      "company": "㈜원익QnC",
+      "title": "[원익큐엔씨] 신입/경력사원 모집",
+      "category": "공정/소자",
+      "majors": [
+        "재료",
+        "화학"
+      ],
+      "location": "경북 구미시",
+      "experience": "신입·경력 (고졸 이상)",
+      "deadline": "2026-12-27",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50552967",
+      "added": "2026-12-21"
+    },
+    {
+      "company": "포인트엔지니어링",
+      "title": "CE팀 QA 정규직 채용",
+      "category": "품질/테스트",
+      "majors": [
+        "재료",
+        "화학",
+        "전자전기"
+      ],
+      "location": "충남 아산시",
+      "experience": "경력무관 (대졸 이상)",
+      "deadline": "2026-12-27",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50554477",
+      "added": "2026-12-21"
+    },
+    {
+      "company": "비에스티㈜",
+      "title": "반도체 장비 제조 및 셋업 엔지니어 채용(신입/경력)",
+      "category": "장비/설비",
+      "majors": [
+        "전자전기"
+      ],
+      "location": "경기 화성시",
+      "experience": "신입·경력 (학력무관)",
+      "deadline": "2027-01-23",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50426018",
+      "added": "2026-12-21"
+    },
+    {
+      "company": "피제이엘",
+      "title": "반도체 장비 SET-UP 엔지니어 모집",
+      "category": "장비/설비",
+      "majors": [
+        "전자전기"
+      ],
+      "location": "경기 화성시",
+      "experience": "경력무관 (학력무관)",
+      "deadline": "2027-01-18",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50561849",
+      "added": "2026-12-21"
     }
   ],
   "news": [
