@@ -1,6 +1,6 @@
 {
   "newsUpdatedAt": "2026-12-22T08:27:16+09:00",
-  "jobsUpdatedAt": "2026-12-21T08:32:26+09:00",
+  "jobsUpdatedAt": "2026-12-22T08:31:13+09:00",
   "sample": false,
   "jobs": [
     {
@@ -948,6 +948,49 @@
       "deadline": "2027-01-18",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50561849",
       "added": "2026-12-21"
+    },
+    {
+      "company": "도쿄일렉트론코리아(주)",
+      "title": "도쿄일렉트론코리아 2026 하반기 추가 신입/경력 채용",
+      "category": "장비/설비",
+      "majors": [
+        "전자전기",
+        "재료",
+        "화학"
+      ],
+      "location": "경기 이천시",
+      "experience": "신입·경력 (대졸 이상)",
+      "deadline": "2027-01-03",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869456",
+      "added": "2026-12-22"
+    },
+    {
+      "company": "에이에스엠엘코리아 유한회사",
+      "title": "DUV Quality Material Quality Engineer (1Y contract)",
+      "category": "품질/테스트",
+      "majors": [
+        "재료",
+        "화학",
+        "전자전기"
+      ],
+      "location": "경기 화성시",
+      "experience": "신입·경력 (대졸 이상)",
+      "deadline": "2026-12-27",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50533547",
+      "added": "2026-12-22"
+    },
+    {
+      "company": "Broadcom",
+      "title": "RF Test & Validation Engineer",
+      "category": "품질/테스트",
+      "majors": [
+        "전자전기"
+      ],
+      "location": "서울 서초구",
+      "experience": "신입 (대졸 이상)",
+      "deadline": "상시",
+      "url": "https://linkareer.com/activity/372473",
+      "added": "2026-12-22"
     }
   ],
   "news": [
