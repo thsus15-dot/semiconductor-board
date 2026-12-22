@@ -1,5 +1,5 @@
 {
-  "newsUpdatedAt": "2026-12-22T08:27:16+09:00",
+  "newsUpdatedAt": "2026-12-23T08:27:18+09:00",
   "jobsUpdatedAt": "2026-12-22T08:31:13+09:00",
   "sample": false,
   "jobs": [
@@ -996,42 +996,81 @@
   "news": [
     {
       "scope": "daily",
-      "tag": "정책·통상",
-      "press": "전자신문",
+      "tag": "패키징·투자",
+      "press": "서울경제",
       "time": "12/22",
-      "title": "美 하원, '반도체 수출통제 패키지' 331대 0 만장일치 통과…트럼프 서명만 남아",
+      "title": "삼성, 브로드컴과 사각 패널 만든다",
       "summary": [
-        "미 하원, 21일 수출통제현대화법 331대 0 가결…대통령 서명만 남아",
-        "AI 감시법·반도체 보안법·매치법 포함…동맹국 동일 수준 통제 요구",
-        "삼성·SK 중국 팹 유지 및 국내 소부장 대중 판로 타격 우려"
+        "삼성전자 천안 5공장 PLP 라인서 브로드컴 차세대 AI 칩 패키징 검증",
+        "기흥 6라인 등 신규 PLP 라인 최대 2개로 증설 검토…268조 협력 결실",
+        "원형 웨이퍼 대신 사각 패널 적용해 초대형 AI 칩 생산 효율 극대화"
       ],
-      "url": "https://www.etnews.com/20261222000003"
+      "url": "https://www.sedaily.com/article/20129891"
     },
     {
       "scope": "daily",
-      "tag": "메모리·투자",
-      "press": "한국경제",
-      "time": "12/21",
-      "title": "[단독] 삼성, 내년 HBM4E용 D램 '월 16만장' 확충한다",
+      "tag": "기판·패키징",
+      "press": "ZDNet",
+      "time": "12/22",
+      "title": "\"TGV 대신 TSG\"…신공정으로 유리기판 시장 노리는 스타트업",
       "summary": [
-        "약 20조원 이상 투입해 HBM4E용 D램 월 최대 16만장 증설",
-        "평택 P4·P5에 1c D램 신규 라인 월 11만~12만장 구축",
-        "기존 P3 범용 D램 라인 중 월 3만~4만장도 1c 공정으로 전환"
+        "글라시온, 유리 구멍 뚫는 TGV 대신 구리핀 열합착 TSG 신공정 공개",
+        "레이저 가공·도금 생략해 미세 균열·보이드 결함 원천 차단",
+        "자체 열사이클 300회·리플로우 10회 시험 통과…2028년 양산 목표"
       ],
-      "url": "https://www.hankyung.com/article/202612212703i"
+      "url": "https://zdnet.co.kr/view/?no=20261222121054"
     },
     {
       "scope": "daily",
-      "tag": "장비·후공정",
-      "press": "전자신문",
-      "time": "12/21",
-      "title": "자비스, 유리기판 넘어 반도체 후공정…OSAT향 X-rayCT 수주",
+      "tag": "AI칩·시장",
+      "press": "디일렉",
+      "time": "12/22",
+      "title": "인텔, 中서 AI GPU 200만개 구매 약정 확보... 엔비디아 대체재로 부상",
       "summary": [
-        "OSAT 기업으로부터 고해상도 X-ray CT 'XAVIS SEMI' 수주",
-        "유리기판 TGV 검사에 이어 후공정 BGA 솔더볼 비파괴 검사 적용",
-        "광학 검사로 못 찾는 보이드·쇼트 결함 투과 검출…2027년 2월 납기"
+        "바이트댄스·알리바바·텐센트 등과 신형 AI GPU 200만개 구매 약정",
+        "거래 규모 160억~220억달러 추정…엔비디아 중국 공급 중단 틈새 공략",
+        "추론 특화 '크레센트 아일랜드' 내년 2분기 양산·연간 100만개 목표"
       ],
-      "url": "https://www.etnews.com/20261218000381"
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67262"
+    },
+    {
+      "scope": "daily",
+      "tag": "소재·패키징",
+      "press": "디일렉",
+      "time": "12/22",
+      "title": "日도레이, 대만에 반도체용 폴리이미드 생산거점 구축",
+      "summary": [
+        "日도레이·대만 AEMC, 지분 51대 49 합작법인 '도레이 AEMC' 설립",
+        "자본금 4억300만대만달러 투입…내년 2월 대만 타오위안시 설립 예정",
+        "FO-PLP·RDL 절연막용 감광성 폴리이미드(PSPI) 등 차세대 소재 공급"
+      ],
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67277"
+    },
+    {
+      "scope": "daily",
+      "tag": "소재·전력",
+      "press": "디일렉",
+      "time": "12/22",
+      "title": "인피니언, 日레조낙과 8인치 SiC 에피택셜 웨이퍼 LTA 체결",
+      "summary": [
+        "인피니언, 일본 레조낙과 200mm(8인치) SiC 에피택셜 웨이퍼 장기계약",
+        "AI 데이터센터 전원공급장치(PSU)·차단기 등 고전압 전력반도체 수요 대응",
+        "6인치 대비 면적 78% 넓은 8인치 대구경화로 전력반도체 원가 절감"
+      ],
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67267"
+    },
+    {
+      "scope": "daily",
+      "tag": "해외",
+      "press": "TrendForce(영문)",
+      "time": "12/22",
+      "title": "삼성 2nm 엑시노스 2700, LPDDR5X 유지·SbS 패키징으로 열저항 최대 20% 감소",
+      "summary": [
+        "삼성 2nm 플래그십 AP 엑시노스 2700, 공식 사양에 SbS 패키징 채택",
+        "프로세서 옆에 RAM 나란히 배치해 열저항 최대 20% 개선…클럭 유지 유리",
+        "원가 부담 반영해 메모리는 LPDDR5X 유지·UFS 4.1 및 5.0 지원"
+      ],
+      "url": "https://www.trendforce.com/news/2026/12/22/news-samsungs-2nm-exynos-2700-retains-lpddr5x-cuts-thermal-resistance-by-up-to-20-via-sbs-packaging/"
     },
     {
       "scope": "daily",
@@ -1047,30 +1086,17 @@
       "url": "https://www.trendforce.com/news/2026/12/21/news-tsmc-reportedly-explores-3d-memory-foundry-role-through-capacitorless-designs-and-vertical-stacking/"
     },
     {
-      "scope": "daily",
-      "tag": "해외",
-      "press": "TrendForce(영문)",
-      "time": "12/21",
-      "title": "삼성·SK하이닉스, MFC 부품난에 2027년 장비 납기 지연 우려…직접 조달 나서",
+      "scope": "weekly",
+      "tag": "정책·통상",
+      "press": "전자신문",
+      "time": "12/22",
+      "title": "美 하원, '반도체 수출통제 패키지' 331대 0 만장일치 통과…트럼프 서명만 남아",
       "summary": [
-        "식각·증착용 가스유량제어기(MFC) 부족으로 내년 초 장비 납기 차질 우려",
-        "삼성 대체 공급사 평가·SK하이닉스 일본 조달 인력 파견 등 직접 확보",
-        "세계 시장 60% 점유 호리바, AMAT·램리서치 등 물량 우선 배정 여파"
+        "미 하원, 21일 수출통제현대화법 331대 0 가결…대통령 서명만 남아",
+        "AI 감시법·반도체 보안법·매치법 포함…동맹국 동일 수준 통제 요구",
+        "삼성·SK 중국 팹 유지 및 국내 소부장 대중 판로 타격 우려"
       ],
-      "url": "https://www.trendforce.com/news/2026/12/21/news-samsung-sk-hynix-reportedly-step-in-to-source-mfcs-as-component-shortages-may-delay-chip-tool-deliveries-in-2027/"
-    },
-    {
-      "scope": "daily",
-      "tag": "소재·공정",
-      "press": "ZDNet",
-      "time": "12/20",
-      "title": "원익머트리얼즈, SK하이닉스와 EUV 주석 박막 특허 공동 출원",
-      "summary": [
-        "2025년 5월 공동 출원한 EUV 노광용 주석 함유 박막 제조 특허 이달 공개",
-        "CVD·ALD 방식 균일 박막 형성 기술로 EUV 금속산화물 레지스트 적용 가능",
-        "양사 첫 공동 특허 출원…향후 EUV용 주석계 소재 개발·사업화 협력 기대"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261220024538"
+      "url": "https://www.etnews.com/20261222000003"
     },
     {
       "scope": "weekly",
@@ -1136,45 +1162,6 @@
         "외주 물량 절반 담당하던 필리핀 거점 내재화…AI 데이터센터용 eSSD 대응"
       ],
       "url": "https://www.thelec.kr/news/articleView.html?idxno=67085"
-    },
-    {
-      "scope": "weekly",
-      "tag": "기판·패키징",
-      "press": "ZDNet",
-      "time": "12/15",
-      "title": "LG이노텍, 반도체기판에 3조 투자…FC-BGA는 2.3조",
-      "summary": [
-        "2030년까지 반도체 기판 3조원 투자…FC-BGA에 2조3000억원 배정",
-        "2029년까지 국내 1.1조·베트남 1.2조 투입해 FC-BGA 거점 이원화",
-        "2028년까지 AI 가속기·서버용 고다층·대면적 하이엔드 기판 시장 진입"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261215172527"
-    },
-    {
-      "scope": "weekly",
-      "tag": "장비·시황",
-      "press": "ZDNet",
-      "time": "12/15",
-      "title": "\"올 세계 반도체 장비 매출 244조원\"…역대 최대치 경신",
-      "summary": [
-        "SEMI, 올해 글로벌 반도체 장비 매출 전년비 35.1%↑ 1820억달러 전망",
-        "D램 장비 65%·테스트 50.8%·조립패키징 25.8% 등 전 공정 동반 성장",
-        "2027년 2400억·2028년 2790억달러로 5년 연속 최고치 경신 예측"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261215163052"
-    },
-    {
-      "scope": "weekly",
-      "tag": "정책·산단",
-      "press": "ZDNet",
-      "time": "12/15",
-      "title": "'호남권 반도체 국가산단 조성안' 국무회의 의결...산단부지 188만평 늘어",
-      "summary": [
-        "15일 국무회의서 호남권 반도체 첨단 국가산단 조성안 의결…예타 면제 추진",
-        "총 438만평 규모로 기존 250만평 대비 188만평 확대…인허가 패스트트랙",
-        "공항부지 269만평에 반도체 팹·필수시설, 확장부지 169만평에 협력사 배치"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261215160109"
     }
   ],
   "ticker": [
