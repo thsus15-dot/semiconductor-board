@@ -1,6 +1,6 @@
 {
   "newsUpdatedAt": "2026-12-23T08:27:18+09:00",
-  "jobsUpdatedAt": "2026-12-22T08:31:13+09:00",
+  "jobsUpdatedAt": "2026-12-23T08:30:49+09:00",
   "sample": false,
   "jobs": [
     {
@@ -395,21 +395,6 @@
       "added": "2026-12-01"
     },
     {
-      "company": "(주)비아트론",
-      "title": "반도체장비 공정개발 신입or경력직 채용",
-      "category": "공정/소자",
-      "majors": [
-        "전자전기",
-        "재료",
-        "화학"
-      ],
-      "location": "경기 수원시",
-      "experience": "신입·경력 (초대졸 이상)",
-      "deadline": "2027-01-16",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55597140",
-      "added": "2026-12-01"
-    },
-    {
       "company": "㈜케이씨이노베이션",
       "title": "2026년 각 부문별 신입/경력 채용",
       "category": "장비/설비",
@@ -561,33 +546,6 @@
       "experience": "경력무관 (초대졸 이상)",
       "deadline": "2026-12-16",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55584531",
-      "added": "2026-12-07"
-    },
-    {
-      "company": "KC파츠텍",
-      "title": "세정공정 엔지니어",
-      "category": "공정/소자",
-      "majors": [
-        "화학",
-        "재료"
-      ],
-      "location": "충남 천안시",
-      "experience": "신입·경력 (초대졸 이상)",
-      "deadline": "2026-12-31",
-      "url": "https://linkareer.com/activity/354445",
-      "added": "2026-12-07"
-    },
-    {
-      "company": "송암시스콤(주)",
-      "title": "반도체장비 설치엔지니어 신입",
-      "category": "장비/설비",
-      "majors": [
-        "전자전기"
-      ],
-      "location": "경기 화성시",
-      "experience": "신입 (고졸 이상)",
-      "deadline": "2027-01-01",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746497",
       "added": "2026-12-07"
     },
     {
@@ -868,19 +826,6 @@
       "added": "2026-12-17"
     },
     {
-      "company": "KC이노베이션",
-      "title": "[신입/경력] CS 담당(청주) — Scrubber 장비 유지보수",
-      "category": "장비/설비",
-      "majors": [
-        "전자전기"
-      ],
-      "location": "충북 청주시 흥덕구",
-      "experience": "신입·경력 (고졸 이상)",
-      "deadline": "상시",
-      "url": "https://linkareer.com/activity/363597",
-      "added": "2026-12-17"
-    },
-    {
       "company": "앰코테크놀로지코리아㈜",
       "title": "[신입] 제조장비직(Maint), Equipment Solution (인천 송도)",
       "category": "장비/설비",
@@ -921,32 +866,6 @@
       "experience": "경력무관 (대졸 이상)",
       "deadline": "2026-12-27",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50554477",
-      "added": "2026-12-21"
-    },
-    {
-      "company": "비에스티㈜",
-      "title": "반도체 장비 제조 및 셋업 엔지니어 채용(신입/경력)",
-      "category": "장비/설비",
-      "majors": [
-        "전자전기"
-      ],
-      "location": "경기 화성시",
-      "experience": "신입·경력 (학력무관)",
-      "deadline": "2027-01-23",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50426018",
-      "added": "2026-12-21"
-    },
-    {
-      "company": "피제이엘",
-      "title": "반도체 장비 SET-UP 엔지니어 모집",
-      "category": "장비/설비",
-      "majors": [
-        "전자전기"
-      ],
-      "location": "경기 화성시",
-      "experience": "경력무관 (학력무관)",
-      "deadline": "2027-01-18",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50561849",
       "added": "2026-12-21"
     },
     {
@@ -991,6 +910,91 @@
       "deadline": "상시",
       "url": "https://linkareer.com/activity/372473",
       "added": "2026-12-22"
+    },
+    {
+      "company": "히타치하이테크코리아",
+      "title": "2027년 정기채용(신입/경력) — 반도체 장비 Field·Process Engineer",
+      "category": "장비/설비",
+      "majors": [
+        "전자전기",
+        "재료",
+        "화학"
+      ],
+      "location": "경기 성남·화성·수원·이천·충북 청주",
+      "experience": "신입·경력 (대졸 이상)",
+      "deadline": "2027-01-03",
+      "url": "https://linkareer.com/activity/372986",
+      "added": "2026-12-23"
+    },
+    {
+      "company": "LT소재",
+      "title": "2027년 상반기 신입/경력 채용 — 반도체소재(전구체)·접합재료(Solder) 개발",
+      "category": "첨단패키징",
+      "majors": [
+        "화학",
+        "재료"
+      ],
+      "location": "경기 용인·안성·서울 금천·강서",
+      "experience": "신입·경력 (대졸 이상)",
+      "deadline": "2027-01-03",
+      "url": "https://linkareer.com/activity/372982",
+      "added": "2026-12-23"
+    },
+    {
+      "company": "와이씨켐(주)",
+      "title": "반도체 소재개발 연구원 및 연구보조 채용 공고",
+      "category": "공정/소자",
+      "majors": [
+        "화학",
+        "재료"
+      ],
+      "location": "경북 성주군",
+      "experience": "경력무관 (초대졸 이상)",
+      "deadline": "2027-01-17",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55878281",
+      "added": "2026-12-23"
+    },
+    {
+      "company": "(주)아이씨디",
+      "title": "반도체 식각공정 개발 연구원 채용",
+      "category": "공정/소자",
+      "majors": [
+        "재료",
+        "화학",
+        "전자전기"
+      ],
+      "location": "경기 안성시",
+      "experience": "신입 (대졸 이상)",
+      "deadline": "상시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681196",
+      "added": "2026-12-23"
+    },
+    {
+      "company": "기가비스(주)",
+      "title": "반도체 기판 검사 장비 셋업 유지·보수 담당자 모집",
+      "category": "장비/설비",
+      "majors": [
+        "전자전기",
+        "재료"
+      ],
+      "location": "경기 화성시",
+      "experience": "경력무관 (초대졸 이상)",
+      "deadline": "2027-02-12",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833101",
+      "added": "2026-12-23"
+    },
+    {
+      "company": "(주)싸이맥스",
+      "title": "고객서비스팀 CS엔지니어 (신입/경력)사원 채용",
+      "category": "장비/설비",
+      "majors": [
+        "전자전기"
+      ],
+      "location": "경기 화성시",
+      "experience": "신입·경력 (초대졸 이상)",
+      "deadline": "2027-01-21",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55908086",
+      "added": "2026-12-23"
     }
   ],
   "news": [
