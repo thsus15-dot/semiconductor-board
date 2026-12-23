@@ -1,5 +1,5 @@
 {
-  "newsUpdatedAt": "2026-12-23T08:27:18+09:00",
+  "newsUpdatedAt": "2026-12-24T08:27:26+09:00",
   "jobsUpdatedAt": "2026-12-23T08:30:49+09:00",
   "sample": false,
   "jobs": [
@@ -1000,6 +1000,58 @@
   "news": [
     {
       "scope": "daily",
+      "tag": "투자·AI",
+      "press": "파이낸셜뉴스",
+      "time": "12/24",
+      "title": "SK하이닉스, AI·반도체 펀드에 13.4조원 출자한다",
+      "summary": [
+        "23일 이사회서 AI·반도체 펀드에 100억달러(약 13.4조원) 출자 의결",
+        "외부 펀드 통한 간접투자…내년 1월부터 1년간 분기별 현금 분할 납입",
+        "AI 산업 장기 성장 참여 및 투자 수익 제고 목적"
+      ],
+      "url": "https://www.fnnews.com/news/202612240753019099"
+    },
+    {
+      "scope": "daily",
+      "tag": "시황·수급",
+      "press": "서울경제",
+      "time": "12/24",
+      "title": "5년도 짧다는 빅테크…삼성·SK, 메모리 계약 7년 “2033년 물량까지 달라”[biz-플러스]",
+      "summary": [
+        "삼성·SK하이닉스, 빅테크 요청으로 메모리 장기공급계약(LTA) 7년으로 확대",
+        "삼성 2030년 캐파 최대 70%·SK 2027~2028년 50% 이상 장기물량 확보",
+        "마이크론도 잔여 수행의무(RPO) 매출 인식 기간을 5년서 7년으로 연장"
+      ],
+      "url": "https://www.sedaily.com/article/20130492"
+    },
+    {
+      "scope": "daily",
+      "tag": "소재·공정",
+      "press": "디일렉",
+      "time": "12/23",
+      "title": "에코프로에이치엔, 마이크론에 허니컴 촉매 첫 공급",
+      "summary": [
+        "진천 초평사업장서 생산한 반도체 온실가스 저감 허니컴 촉매 첫 출하",
+        "벌집 구조로 분해 표면적 3배 확대…현장 실증서 CF4 처리효율 99% 이상",
+        "236억원 투자해 공장 구축…마이크론 추가 공급 및 해외 고객 확대 추진"
+      ],
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67321"
+    },
+    {
+      "scope": "daily",
+      "tag": "시황·가격",
+      "press": "ZDNet",
+      "time": "12/23",
+      "title": "서버용 DDR5 메모리 현물가격, 고점 대비 40% 하락",
+      "summary": [
+        "서버용 DDR5 32GB 모듈 현물가 9월 말 2190달러서 21일 1235달러로 44% 하락",
+        "DDR5 16Gb 모듈 현물가도 50.83달러로 11월 고정거래가(51달러) 하회",
+        "美 대중 수출통제 강화로 中 빅테크 서버 수요 둔화 및 계약 조정 요구 영향"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261223155005"
+    },
+    {
+      "scope": "daily",
       "tag": "패키징·투자",
       "press": "서울경제",
       "time": "12/22",
@@ -1013,81 +1065,29 @@
     },
     {
       "scope": "daily",
-      "tag": "기판·패키징",
+      "tag": "해외·인프라",
       "press": "ZDNet",
-      "time": "12/22",
-      "title": "\"TGV 대신 TSG\"…신공정으로 유리기판 시장 노리는 스타트업",
+      "time": "12/23",
+      "title": "ST마이크로, AWS와 수십억달러 AIDC 레이저 공급계약",
       "summary": [
-        "글라시온, 유리 구멍 뚫는 TGV 대신 구리핀 열합착 TSG 신공정 공개",
-        "레이저 가공·도금 생략해 미세 균열·보이드 결함 원천 차단",
-        "자체 열사이클 300회·리플로우 10회 시험 통과…2028년 양산 목표"
+        "ST마이크로, AWS와 AI 데이터센터 광 인터커넥트용 레이저 2차 다년계약",
+        "인화인듐(InP) 연속파 레이저 공급…대금 지급과 연계해 최대 1360만주 워런트 발행",
+        "AWS 클라우드 컴퓨팅 인프라 내 고성능 광연결 핵심 공급업체 입지 강화"
       ],
-      "url": "https://zdnet.co.kr/view/?no=20261222121054"
-    },
-    {
-      "scope": "daily",
-      "tag": "AI칩·시장",
-      "press": "디일렉",
-      "time": "12/22",
-      "title": "인텔, 中서 AI GPU 200만개 구매 약정 확보... 엔비디아 대체재로 부상",
-      "summary": [
-        "바이트댄스·알리바바·텐센트 등과 신형 AI GPU 200만개 구매 약정",
-        "거래 규모 160억~220억달러 추정…엔비디아 중국 공급 중단 틈새 공략",
-        "추론 특화 '크레센트 아일랜드' 내년 2분기 양산·연간 100만개 목표"
-      ],
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=67262"
-    },
-    {
-      "scope": "daily",
-      "tag": "소재·패키징",
-      "press": "디일렉",
-      "time": "12/22",
-      "title": "日도레이, 대만에 반도체용 폴리이미드 생산거점 구축",
-      "summary": [
-        "日도레이·대만 AEMC, 지분 51대 49 합작법인 '도레이 AEMC' 설립",
-        "자본금 4억300만대만달러 투입…내년 2월 대만 타오위안시 설립 예정",
-        "FO-PLP·RDL 절연막용 감광성 폴리이미드(PSPI) 등 차세대 소재 공급"
-      ],
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=67277"
-    },
-    {
-      "scope": "daily",
-      "tag": "소재·전력",
-      "press": "디일렉",
-      "time": "12/22",
-      "title": "인피니언, 日레조낙과 8인치 SiC 에피택셜 웨이퍼 LTA 체결",
-      "summary": [
-        "인피니언, 일본 레조낙과 200mm(8인치) SiC 에피택셜 웨이퍼 장기계약",
-        "AI 데이터센터 전원공급장치(PSU)·차단기 등 고전압 전력반도체 수요 대응",
-        "6인치 대비 면적 78% 넓은 8인치 대구경화로 전력반도체 원가 절감"
-      ],
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=67267"
+      "url": "https://zdnet.co.kr/view/?no=20261223091154"
     },
     {
       "scope": "daily",
       "tag": "해외",
       "press": "TrendForce(영문)",
-      "time": "12/22",
-      "title": "삼성 2nm 엑시노스 2700, LPDDR5X 유지·SbS 패키징으로 열저항 최대 20% 감소",
+      "time": "12/23",
+      "title": "이비덴 기판 생산능력 2035년까지 사실상 완판…중국 고객사 여력 없어",
       "summary": [
-        "삼성 2nm 플래그십 AP 엑시노스 2700, 공식 사양에 SbS 패키징 채택",
-        "프로세서 옆에 RAM 나란히 배치해 열저항 최대 20% 개선…클럭 유지 유리",
-        "원가 부담 반영해 메모리는 LPDDR5X 유지·UFS 4.1 및 5.0 지원"
+        "日 이비덴 가와시마 사장, 기존·계획 기판 생산능력 2035년까지 거의 예약 완료",
+        "엔비디아·인텔·AMD 등 美 고객사 수요 집중으로 중국 고객사 배정 여력 없어",
+        "2030년 이후 가동 예정 신공장 4곳(총 2조엔, 약 124억달러 투자)까지 선계약"
       ],
-      "url": "https://www.trendforce.com/news/2026/12/22/news-samsungs-2nm-exynos-2700-retains-lpddr5x-cuts-thermal-resistance-by-up-to-20-via-sbs-packaging/"
-    },
-    {
-      "scope": "daily",
-      "tag": "해외",
-      "press": "TrendForce(영문)",
-      "time": "12/21",
-      "title": "TSMC, '커패시터리스·수직적층' 3D 메모리 파운드리 사업 타진",
-      "summary": [
-        "엔비디아 등 요청으로 3D D램 생산 타당성 검토…공급망 다변화",
-        "SoIC 플랫폼으로 로직 칩 위 3D D램·SRAM 직접 적층 추진",
-        "2029년 3D D램 1pJ/bit 이하 목표…HBM5 N3P 베이스다이 적용"
-      ],
-      "url": "https://www.trendforce.com/news/2026/12/21/news-tsmc-reportedly-explores-3d-memory-foundry-role-through-capacitorless-designs-and-vertical-stacking/"
+      "url": "https://www.trendforce.com/news/2026/12/23/news-ibidens-substrate-capacity-reportedly-nearly-sold-out-through-2035-leaving-no-room-for-chinese-customers/"
     },
     {
       "scope": "weekly",
@@ -1101,6 +1101,19 @@
         "삼성·SK 중국 팹 유지 및 국내 소부장 대중 판로 타격 우려"
       ],
       "url": "https://www.etnews.com/20261222000003"
+    },
+    {
+      "scope": "weekly",
+      "tag": "기판·패키징",
+      "press": "ZDNet",
+      "time": "12/22",
+      "title": "\"TGV 대신 TSG\"…신공정으로 유리기판 시장 노리는 스타트업",
+      "summary": [
+        "글라시온, 유리 구멍 뚫는 TGV 대신 구리핀 열합착 TSG 신공정 공개",
+        "레이저 가공·도금 생략해 미세 균열·보이드 결함 원천 차단",
+        "자체 열사이클 300회·리플로우 10회 시험 통과…2028년 양산 목표"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261222121054"
     },
     {
       "scope": "weekly",
