@@ -1,6 +1,6 @@
 {
   "newsUpdatedAt": "2026-12-28T08:27:18+09:00",
-  "jobsUpdatedAt": "2026-12-25T08:30:22+09:00",
+  "jobsUpdatedAt": "2026-12-28T08:31:10+09:00",
   "sample": false,
   "jobs": [
     {
@@ -1025,6 +1025,34 @@
       "deadline": "2027-01-08",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793356",
       "added": "2026-12-25"
+    },
+    {
+      "company": "써모피셔사이언티픽 코리아",
+      "title": "12월 4주차 신입/경력 채용 — 반도체·화학 엔지니어·R&D",
+      "category": "공정/소자",
+      "majors": [
+        "재료",
+        "화학",
+        "전자전기"
+      ],
+      "location": "서울 강남구·경기 용인시 기흥구",
+      "experience": "신입·경력 (고졸 이상)",
+      "deadline": "2026-12-30",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50596691",
+      "added": "2026-12-28"
+    },
+    {
+      "company": "Broadcom",
+      "title": "RF Test & Validation Engineer",
+      "category": "품질/테스트",
+      "majors": [
+        "전자전기"
+      ],
+      "location": "서울 서초구",
+      "experience": "신입 (대졸 이상)",
+      "deadline": "2027-03-21",
+      "url": "https://linkareer.com/activity/372473",
+      "added": "2026-12-28"
     }
   ],
   "news": [
