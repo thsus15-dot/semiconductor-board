@@ -1,6 +1,6 @@
 {
   "newsUpdatedAt": "2026-12-29T08:27:18+09:00",
-  "jobsUpdatedAt": "2026-12-28T08:31:10+09:00",
+  "jobsUpdatedAt": "2026-12-29T08:31:18+09:00",
   "sample": false,
   "jobs": [
     {
@@ -59,18 +59,6 @@
       "deadline": "2026-11-29",
       "url": "https://linkareer.com/activity/364399",
       "added": "2026-11-16"
-    },
-    {
-      "company": "㈜지아이에스",
-      "title": "반도체 Set-up·A/S 장비기술팀 신입/경력",
-      "category": "장비/설비",
-      "majors": [
-        "전자전기"
-      ],
-      "location": "경기 안양",
-      "experience": "신입·경력 (초대졸 이상)",
-      "deadline": "2026-11-28",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50069047"
     },
     {
       "company": "㈜피델릭스",
@@ -1053,6 +1041,50 @@
       "deadline": "2027-03-21",
       "url": "https://linkareer.com/activity/372473",
       "added": "2026-12-28"
+    },
+    {
+      "company": "㈜유진테크",
+      "title": "CRE(CS) 신입사원 채용",
+      "category": "장비/설비",
+      "majors": [
+        "전자전기",
+        "재료"
+      ],
+      "location": "경기 용인시 처인구",
+      "experience": "신입 (대졸 이상)",
+      "deadline": "2027-01-15",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50602273",
+      "added": "2026-12-29"
+    },
+    {
+      "company": "디아이티㈜",
+      "title": "레이저 공정개발 인재 채용",
+      "category": "공정/소자",
+      "majors": [
+        "전자전기",
+        "재료",
+        "화학"
+      ],
+      "location": "경기 수원시 영통구",
+      "experience": "경력무관 (대졸 이상)",
+      "deadline": "2027-01-16",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868660",
+      "added": "2026-12-29"
+    },
+    {
+      "company": "국방기술진흥연구소",
+      "title": "2026년 하반기 채용형인턴 모집 공고 — 전기전자·반도체공학 등",
+      "category": "회로설계",
+      "majors": [
+        "전자전기",
+        "재료",
+        "화학"
+      ],
+      "location": "서울·대전·경남",
+      "experience": "신입·경력 (대졸·석사·박사)",
+      "deadline": "2027-01-11",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=308419",
+      "added": "2026-12-29"
     }
   ],
   "news": [
