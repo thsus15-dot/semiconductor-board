@@ -1,5 +1,5 @@
 {
-  "newsUpdatedAt": "2026-12-28T08:27:18+09:00",
+  "newsUpdatedAt": "2026-12-29T08:27:18+09:00",
   "jobsUpdatedAt": "2026-12-28T08:31:10+09:00",
   "sample": false,
   "jobs": [
@@ -1071,19 +1071,84 @@
     },
     {
       "scope": "daily",
-      "tag": "패키징·장비",
-      "press": "전자신문",
-      "time": "12/27",
-      "title": "새해 '패널 레벨 패키징(PLP)' 공정 시장 본격 개화…공급망 구축 잰걸음",
+      "tag": "메모리·통상",
+      "press": "한스경제",
+      "time": "12/28",
+      "title": "[단독] 미국, CXMT 군사기업 명단 제외…삼성·SK ‘비상’",
       "summary": [
-        "TSMC 'CoPoS' 2028년경 양산 목표…소부장 공정 테스트·장비 선정 진행",
-        "인텔, 사각 패널 기반 'EMIB' 2027년 대량 생산 전환 앞두고 설비 투자 임박",
-        "AI 칩 대형화로 원형 웨이퍼 대비 면적 손실 적은 사각 패널 공정·장비 수요 확대"
+        "미 국방부, 항소법원 판결 따라 1260H 중국 군사기업 명단서 CXMT 삭제",
+        "상무부 장비 수출통제는 유지되나 미국 빅테크의 거래 평판 부담은 완화",
+        "세계 4위 D램사 CXMT, 모바일·범용 D램 시장서 가격 경쟁 심화 우려"
       ],
-      "url": "https://www.etnews.com/20261223000320"
+      "url": "https://www.hansbiz.co.kr/news/articleView.html?idxno=899076"
     },
     {
       "scope": "daily",
+      "tag": "기판·패키징",
+      "press": "전자신문",
+      "time": "12/28",
+      "title": "獨 LPKF, 한국에 '반도체 유리기판 애플리케이션 센터' 설립한다…아시아 고객 서비스 허브 구축",
+      "summary": [
+        "독일 LPKF, 2027년 목표로 한국에 해외 첫 유리기판 기술지원 센터 설립",
+        "AP 사업부 신설·TGV 점유율 80% 기반으로 아시아 R&D·시생산 지원",
+        "경기 남부·충청권 부지 검토…국내 엔지니어 채용 및 IP 분쟁 대응 강화"
+      ],
+      "url": "https://www.etnews.com/20261228000281"
+    },
+    {
+      "scope": "daily",
+      "tag": "패키징·장비",
+      "press": "디일렉",
+      "time": "12/28",
+      "title": "ISC, 사상 첫 분기 매출 1000억원 돌파 예고…HBM4E 소켓 발주 늘었다",
+      "summary": [
+        "ISC, 4분기 매출 전망 1070억원으로 상향…첫 1000억 돌파 예고",
+        "북미 빅테크와 국내 메모리사 7세대 HBM4E 양산용 테스트 소켓 발주 증가",
+        "송도·베트남에 1000억원 투입해 2029년 생산능력 500만개로 확대 계획"
+      ],
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67462"
+    },
+    {
+      "scope": "daily",
+      "tag": "기판·패키징",
+      "press": "디일렉",
+      "time": "12/28",
+      "title": "태성, JWMT 시흥 유리기판 공장에 하이브리드 에칭기 공급",
+      "summary": [
+        "태성, JWMT 시흥 유리기판 양산라인에 하이브리드 에칭 장비 공급 계약",
+        "0.2~2.0㎜ 고두께 유리기판의 TGV 미세 관통홀을 균일하게 식각",
+        "기존 세정·싱귤레이션 장비에 이어 유리기판 공정용 공급 품목 확대"
+      ],
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67466"
+    },
+    {
+      "scope": "daily",
+      "tag": "해외",
+      "press": "TechPowerUp(영문)",
+      "time": "12/29",
+      "title": "인텔, 2029년까지 ASML High-NA EUV 최대 도입 고객사 유지 전망",
+      "summary": [
+        "리서치사 프로세스윈도 전망, 인텔 2029년까지 총 8대 도입으로 최대 고객",
+        "18A 양산·14A 시범·10A 개발용으로 오하이오·오리건 팹에 순차 배치",
+        "동기간 삼성전자 6대·TSMC 4대·SK하이닉스·마이크론 각 1대 도입 예상"
+      ],
+      "url": "https://www.techpowerup.com/356200/intel-to-remain-the-biggest-buyer-of-high-na-euv-systems-through-2029"
+    },
+    {
+      "scope": "daily",
+      "tag": "해외",
+      "press": "Tom's Hardware(영문)",
+      "time": "12/28",
+      "title": "화웨이, EUV 없이 DUV로 1.4나노급 배선 구현 특허 공개…수율·정렬 한계 과제",
+      "summary": [
+        "화웨이, EUV 없이 DUV 노광기로 21nm 미만 배선 피치 구현 특허 공개",
+        "다중 패터닝으로 건식 DUV까지 활용 가능하나 공정 복잡도·수율 한계 지적",
+        "대중 EUV 수출통제 속 1.4나노급 미세공정 우회 시도로 해석"
+      ],
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large"
+    },
+    {
+      "scope": "weekly",
       "tag": "메모리·공정",
       "press": "디일렉",
       "time": "12/27",
@@ -1094,32 +1159,6 @@
         "핀당 16Gbps 이상·전력효율 20% 이상 개선…내년 상업 대량 공급 대비"
       ],
       "url": "https://www.thelec.kr/news/articleView.html?idxno=67410"
-    },
-    {
-      "scope": "daily",
-      "tag": "AI칩·공정",
-      "press": "ZDNet",
-      "time": "12/27",
-      "title": "세레브라스, AI칩 수명 과장 혐의로 피소…'더미 연산'·전력소모 논란",
-      "summary": [
-        "미 투자자, IPO 당시 칩 수명 3~5년 설정이 수익 과대포장이라며 집단소송",
-        "웨이퍼 크기 칩의 실리콘·기판 열팽창률 차 휨 방지 위해 유휴 시 더미 연산 의혹",
-        "회사 측 \"상시 구동 아니며 가동 중단 칩 0.5% 미만\" 반박…인가 여부는 미정"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261226153941"
-    },
-    {
-      "scope": "daily",
-      "tag": "해외",
-      "press": "Tom's Hardware(영문)",
-      "time": "12/27",
-      "title": "엔비디아, 프론티어 AI 모델 개발·하드웨어 직접 임대 및 칩 모니터링 추진",
-      "summary": [
-        "젠슨 황 CEO, 언어 외 물리 AI·로보틱스·바이오 분야 프론티어 모델 개발 선언",
-        "최종 용도 우려 시 AI 하드웨어 소유권 유지한 채 고객에 임대·수십년 모니터링",
-        "미스트랄과 DSX 플랫폼서 오픈웨이트 모델 공동 사전학습…자체 생태계 확장"
-      ],
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
     },
     {
       "scope": "weekly",
