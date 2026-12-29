@@ -1,6 +1,6 @@
 {
   "newsUpdatedAt": "2026-12-30T08:27:19+09:00",
-  "jobsUpdatedAt": "2026-12-29T08:31:18+09:00",
+  "jobsUpdatedAt": "2026-12-30T08:30:18+09:00",
   "sample": false,
   "jobs": [
     {
@@ -34,33 +34,6 @@
       "added": "2026-11-27"
     },
     {
-      "company": "도레이첨단소재",
-      "title": "2026 하반기 신입/경력 채용 — 생산·연구/R&D(방열소재 등)",
-      "category": "공정/소자",
-      "majors": [
-        "재료",
-        "화학"
-      ],
-      "location": "경북 구미·전북 군산·서울 강서",
-      "experience": "신입·경력 (대졸 이상)",
-      "deadline": "2026-11-29",
-      "url": "https://linkareer.com/activity/364838",
-      "added": "2026-11-17"
-    },
-    {
-      "company": "보스반도체",
-      "title": "'26년 하반기 신입 엔지니어 — SoC RTL·검증·Physical Design·Standard Cell/SRAM 설계",
-      "category": "회로설계",
-      "majors": [
-        "전자전기"
-      ],
-      "location": "경기 성남 분당",
-      "experience": "신입 (대졸 이상)",
-      "deadline": "2026-11-29",
-      "url": "https://linkareer.com/activity/364399",
-      "added": "2026-11-16"
-    },
-    {
       "company": "㈜피델릭스",
       "title": "[신입] 메모리반도체 Project Manager",
       "category": "회로설계",
@@ -85,21 +58,6 @@
       "deadline": "2026-12-06",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50362159",
       "added": "2026-11-18"
-    },
-    {
-      "company": "스태츠칩팩코리아",
-      "title": "Process Engineer 신입 모집",
-      "category": "첨단패키징",
-      "majors": [
-        "재료",
-        "화학",
-        "전자전기"
-      ],
-      "location": "인천 영종구",
-      "experience": "신입 (대졸 이상)",
-      "deadline": "2026-11-29",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55592667",
-      "added": "2026-11-20"
     },
     {
       "company": "㈜네패스아크",
@@ -171,20 +129,6 @@
       "deadline": "2026-12-02",
       "url": "https://job.alio.go.kr/recruitview.do?idx=306990",
       "added": "2026-11-20"
-    },
-    {
-      "company": "온세미컨덕터코리아(주)",
-      "title": "Wafer Level Reliability Engineer(신입/반도체)",
-      "category": "품질/테스트",
-      "majors": [
-        "전자전기",
-        "재료"
-      ],
-      "location": "경기 부천",
-      "experience": "신입 (대졸 이상)",
-      "deadline": "2026-11-29",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55607196",
-      "added": "2026-11-23"
     },
     {
       "company": "와이씨켐(주)",
@@ -1085,6 +1029,20 @@
       "deadline": "2027-01-11",
       "url": "https://job.alio.go.kr/recruitview.do?idx=308419",
       "added": "2026-12-29"
+    },
+    {
+      "company": "(주)이오테크닉스",
+      "title": "장비 제작/SET-UP 엔지니어 모집",
+      "category": "장비/설비",
+      "majors": [
+        "전자전기",
+        "재료"
+      ],
+      "location": "경기 안양시 동안구",
+      "experience": "신입·경력 (초대졸 이상)",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55954075",
+      "added": "2026-12-30"
     }
   ],
   "news": [
