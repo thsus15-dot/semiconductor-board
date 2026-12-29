@@ -1,5 +1,5 @@
 {
-  "newsUpdatedAt": "2026-12-29T08:27:18+09:00",
+  "newsUpdatedAt": "2026-12-30T08:27:19+09:00",
   "jobsUpdatedAt": "2026-12-29T08:31:18+09:00",
   "sample": false,
   "jobs": [
@@ -1090,68 +1090,81 @@
   "news": [
     {
       "scope": "daily",
-      "tag": "정책·통상",
-      "press": "ZDNet",
-      "time": "12/28",
-      "title": "美트럼프 \"대중 반도체 수출통제 법안 서명 않겠다\"…발효는 허용",
-      "summary": [
-        "트럼프 대통령, '2026 수출통제 현대화법' 서명 거부…거부권 미행사로 1월 발효",
-        "농산물 수출 타격·대중 관계 악화·중국 반도체 자립 가속 우려를 이유로 들어",
-        "24일 서명 시사 사흘 만에 입장 선회…주요 기업 미국 내 팹 투자 성과 강조"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261228082024"
-    },
-    {
-      "scope": "daily",
-      "tag": "메모리·통상",
-      "press": "한스경제",
-      "time": "12/28",
-      "title": "[단독] 미국, CXMT 군사기업 명단 제외…삼성·SK ‘비상’",
-      "summary": [
-        "미 국방부, 항소법원 판결 따라 1260H 중국 군사기업 명단서 CXMT 삭제",
-        "상무부 장비 수출통제는 유지되나 미국 빅테크의 거래 평판 부담은 완화",
-        "세계 4위 D램사 CXMT, 모바일·범용 D램 시장서 가격 경쟁 심화 우려"
-      ],
-      "url": "https://www.hansbiz.co.kr/news/articleView.html?idxno=899076"
-    },
-    {
-      "scope": "daily",
-      "tag": "기판·패키징",
-      "press": "전자신문",
-      "time": "12/28",
-      "title": "獨 LPKF, 한국에 '반도체 유리기판 애플리케이션 센터' 설립한다…아시아 고객 서비스 허브 구축",
-      "summary": [
-        "독일 LPKF, 2027년 목표로 한국에 해외 첫 유리기판 기술지원 센터 설립",
-        "AP 사업부 신설·TGV 점유율 80% 기반으로 아시아 R&D·시생산 지원",
-        "경기 남부·충청권 부지 검토…국내 엔지니어 채용 및 IP 분쟁 대응 강화"
-      ],
-      "url": "https://www.etnews.com/20261228000281"
-    },
-    {
-      "scope": "daily",
       "tag": "패키징·장비",
-      "press": "디일렉",
-      "time": "12/28",
-      "title": "ISC, 사상 첫 분기 매출 1000억원 돌파 예고…HBM4E 소켓 발주 늘었다",
+      "press": "FETV",
+      "time": "12/29",
+      "title": "[단독] 한미반도체, '차세대 하이브리드 본더' 개발 완료",
       "summary": [
-        "ISC, 4분기 매출 전망 1070억원으로 상향…첫 1000억 돌파 예고",
-        "북미 빅테크와 국내 메모리사 7세대 HBM4E 양산용 테스트 소켓 발주 증가",
-        "송도·베트남에 1000억원 투입해 2029년 생산능력 500만개로 확대 계획"
+        "2세대 다이-투-웨이퍼(D2W) 하이브리드 본더 시제품 개발 완료",
+        "오차정밀도 100nm급 추정…글로벌 메모리사에 평가용 장비 공급",
+        "JDP 검증 거쳐 내년 말 양산용 완성 목표…HBM5 적용 유력"
       ],
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=67462"
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=316100"
     },
     {
       "scope": "daily",
-      "tag": "기판·패키징",
+      "tag": "패키징·투자",
       "press": "디일렉",
-      "time": "12/28",
-      "title": "태성, JWMT 시흥 유리기판 공장에 하이브리드 에칭기 공급",
+      "time": "12/29",
+      "title": "SFA반도체, 834억원 투입해 생산능력 확대",
       "summary": [
-        "태성, JWMT 시흥 유리기판 양산라인에 하이브리드 에칭 장비 공급 계약",
-        "0.2~2.0㎜ 고두께 유리기판의 TGV 미세 관통홀을 균일하게 식각",
-        "기존 세정·싱귤레이션 장비에 이어 유리기판 공정용 공급 품목 확대"
+        "충남 천안 본사 패키징 라인 증설에 834억원 시설투자 결정",
+        "내년 11월까지 기존 시설 전환해 서버·PC향 제품 캐파 7배 확대",
+        "삼성전자·마이크론 등 고객사 수요 대응…내년 매출 9473억원 전망"
       ],
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=67466"
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67565"
+    },
+    {
+      "scope": "daily",
+      "tag": "장비·공급망",
+      "press": "디일렉",
+      "time": "12/29",
+      "title": "삼성전자, 자회사 세메스 두고 테크윙과 메모리 핸들러 공동개발",
+      "summary": [
+        "세메스가 20여년 독점해온 메모리 테스트 핸들러 테크윙과 공동개발",
+        "열제어·자동화 성능 고도화…내년 초 삼성전자에 데모 장비 반입 예정",
+        "평가 통과 시 하반기부터 베트남·온양 후공정 거점 공급 기대"
+      ],
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67522"
+    },
+    {
+      "scope": "daily",
+      "tag": "메모리·투자",
+      "press": "ZDNet",
+      "time": "12/29",
+      "title": "삼성·SK, 새해도 낸드 '전환투자' 집중…국내 팹 설비 도입 논의",
+      "summary": [
+        "캐파 증설 대신 AI용 고부가 낸드 공정 전환투자로 수익성 극대화",
+        "삼성, 시안 X2 이어 새해 평택 P2·P3서 V9 전환투자 추진",
+        "SK하이닉스, 청주 M15서 370단대 V10 전환 위해 발주 논의"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261229101708"
+    },
+    {
+      "scope": "daily",
+      "tag": "인력·정책",
+      "press": "산업통상부",
+      "time": "12/28",
+      "title": "첨단산업 석‧박사 인재양성 20개 특성화대학원이 함께 뛴다",
+      "summary": [
+        "반도체 등 첨단산업 20개 특성화대학원 협의체 28일 공식 출범",
+        "올해 비수도권 6곳 포함 20개 대학원에 총 600억원 지원 집행",
+        "2023년부터 석·박사 1900여명 지원…권역별 성장엔진 연계 강화"
+      ],
+      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172588/view?mno=&pageIndex=1"
+    },
+    {
+      "scope": "daily",
+      "tag": "해외",
+      "press": "TrendForce(영문)",
+      "time": "12/29",
+      "title": "TSMC, 2027년 1분기 첨단공정 웨이퍼 가격 5~10% 인상 검토",
+      "summary": [
+        "AI 칩 수요 급증에 2027년 1분기 첨단공정 가격 5~10% 인상 검토",
+        "2·3나노 물량 2027년까지 선점…3분기 매출 중 3·5나노 비중 61%",
+        "1월 14일 실적발표서 2027년 설비투자·해외 팹 영향 주목"
+      ],
+      "url": "https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call/"
     },
     {
       "scope": "daily",
@@ -1167,17 +1180,30 @@
       "url": "https://www.techpowerup.com/356200/intel-to-remain-the-biggest-buyer-of-high-na-euv-systems-through-2029"
     },
     {
-      "scope": "daily",
-      "tag": "해외",
-      "press": "Tom's Hardware(영문)",
+      "scope": "weekly",
+      "tag": "정책·통상",
+      "press": "ZDNet",
       "time": "12/28",
-      "title": "화웨이, EUV 없이 DUV로 1.4나노급 배선 구현 특허 공개…수율·정렬 한계 과제",
+      "title": "美트럼프 \"대중 반도체 수출통제 법안 서명 않겠다\"…발효는 허용",
       "summary": [
-        "화웨이, EUV 없이 DUV 노광기로 21nm 미만 배선 피치 구현 특허 공개",
-        "다중 패터닝으로 건식 DUV까지 활용 가능하나 공정 복잡도·수율 한계 지적",
-        "대중 EUV 수출통제 속 1.4나노급 미세공정 우회 시도로 해석"
+        "트럼프 대통령, '2026 수출통제 현대화법' 서명 거부…거부권 미행사로 1월 발효",
+        "농산물 수출 타격·대중 관계 악화·중국 반도체 자립 가속 우려를 이유로 들어",
+        "24일 서명 시사 사흘 만에 입장 선회…주요 기업 미국 내 팹 투자 성과 강조"
       ],
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large"
+      "url": "https://zdnet.co.kr/view/?no=20261228082024"
+    },
+    {
+      "scope": "weekly",
+      "tag": "메모리·통상",
+      "press": "한스경제",
+      "time": "12/28",
+      "title": "[단독] 미국, CXMT 군사기업 명단 제외…삼성·SK ‘비상’",
+      "summary": [
+        "미 국방부, 항소법원 판결 따라 1260H 중국 군사기업 명단서 CXMT 삭제",
+        "상무부 장비 수출통제는 유지되나 미국 빅테크의 거래 평판 부담은 완화",
+        "세계 4위 D램사 CXMT, 모바일·범용 D램 시장서 가격 경쟁 심화 우려"
+      ],
+      "url": "https://www.hansbiz.co.kr/news/articleView.html?idxno=899076"
     },
     {
       "scope": "weekly",
@@ -1256,32 +1282,6 @@
         "2030년 이후 가동 예정 신공장 4곳(총 2조엔, 약 124억달러 투자)까지 선계약"
       ],
       "url": "https://www.trendforce.com/news/2026/12/23/news-ibidens-substrate-capacity-reportedly-nearly-sold-out-through-2035-leaving-no-room-for-chinese-customers/"
-    },
-    {
-      "scope": "weekly",
-      "tag": "기판·패키징",
-      "press": "ZDNet",
-      "time": "12/22",
-      "title": "\"TGV 대신 TSG\"…신공정으로 유리기판 시장 노리는 스타트업",
-      "summary": [
-        "글라시온, 유리 구멍 뚫는 TGV 대신 구리핀 열합착 TSG 신공정 공개",
-        "레이저 가공·도금 생략해 미세 균열·보이드 결함 원천 차단",
-        "자체 열사이클 300회·리플로우 10회 시험 통과…2028년 양산 목표"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261222121054"
-    },
-    {
-      "scope": "weekly",
-      "tag": "정책·통상",
-      "press": "산업통상부",
-      "time": "12/22",
-      "title": "반도체 수출통제 파고, 정부와 기업이 함께 넘는다",
-      "summary": [
-        "산업부, 22일 반도체 기업·협회와 제3회 민-관 산업안보 대화 개최",
-        "미 의회 수출통제 3개법 통과 및 바세나르 체제 후공정·장비 통제 확대 논의 공유",
-        "1대1 간담회로 기업별 영향·대응방안 점검…정부 차원 밀착 지원 추진"
-      ],
-      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172578/view?mno=&pageIndex=1"
     }
   ],
   "ticker": [
