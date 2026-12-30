@@ -1,5 +1,5 @@
 {
-  "newsUpdatedAt": "2026-12-30T08:27:19+09:00",
+  "newsUpdatedAt": "2026-12-31T08:27:18+09:00",
   "jobsUpdatedAt": "2026-12-30T08:30:18+09:00",
   "sample": false,
   "jobs": [
@@ -1048,6 +1048,97 @@
   "news": [
     {
       "scope": "daily",
+      "tag": "장비·투자",
+      "press": "ZDNet",
+      "time": "12/30",
+      "title": "SK하이닉스, ASML서 '9.3조' DUV 노광장비 도입",
+      "summary": [
+        "ASML과 9조3135억원 규모 DUV 노광장비 도입 계약 공시",
+        "2028년 말까지 2년간 분할 취득…메모리 생산 대응 목적",
+        "올해 3월 11.9조 EUV 포함 ASML 누적 발주 21.2조원"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261230203239"
+    },
+    {
+      "scope": "daily",
+      "tag": "파운드리·장비",
+      "press": "디일렉",
+      "time": "12/30",
+      "title": "삼성전자, GaN 생산장비 DB하이텍에 매각 검토",
+      "summary": [
+        "내년 2월 기흥 GaN 라인 MOCVD 가스 공급 중단 통보",
+        "월 1500장 규모 8인치 GaN 제조장비 DB하이텍 매각 검토",
+        "DB하이텍 인수 시 GaN 캐파 월 2300장으로 2.9배 확대"
+      ],
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67600"
+    },
+    {
+      "scope": "daily",
+      "tag": "소재·공정",
+      "press": "디일렉",
+      "time": "12/30",
+      "title": "동진쎄미켐, PR 원료 핵심 공급사 삼양엔씨켐서 켐트로스로",
+      "summary": [
+        "동진쎄미켐, KrF 포토레지스트 폴리머 신규 물량 켐트로스 배정",
+        "기존 삼양엔씨켐과 가격·신규 품목 이견…공급망 다변화 추진",
+        "켐트로스, 삼성 낸드향 PR 폴리머 양산…내년 공급 2배 전망"
+      ],
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67608"
+    },
+    {
+      "scope": "daily",
+      "tag": "정책·소부장",
+      "press": "산업통상부",
+      "time": "12/30",
+      "title": "로봇·반도체 등 28개 기업 사업재편 승인",
+      "summary": [
+        "산업부, 28개 기업 신산업 사업재편 승인…5년간 1693억 투자",
+        "머신앤비전, 반도체 유리기판 구멍 정밀 검사장비 시장 진출",
+        "그린케미칼, 반도체 세정제·전자부품 코팅 소재로 사업 다각화"
+      ],
+      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172598/view?mno=&pageIndex=1"
+    },
+    {
+      "scope": "daily",
+      "tag": "시황·전망",
+      "press": "ZDNet",
+      "time": "12/30",
+      "title": "\"새해 D램 가격 꺾인다\" vs \"사상 첫 1조달러 시대 온다\"…엇갈리는 전망",
+      "summary": [
+        "서버 DDR5 32GB 현물가 9월 말 대비 44% 하락해 조정론 대두",
+        "JP모건, 내년 상반기 D램 고정거래가 정점·낸드 공급과잉 전환 전망",
+        "반면 옴디아, 내년 D램 ASP 40.9%↑·매출 1.14조달러 전망"
+      ],
+      "url": "https://zdnet.co.kr/view/?no=20261230103121"
+    },
+    {
+      "scope": "daily",
+      "tag": "해외",
+      "press": "TrendForce(영문)",
+      "time": "12/30",
+      "title": "구글, 2027년 TPU 생산량 엔비디아 AI GPU 수준 근접 전망",
+      "summary": [
+        "로이터 인용, 구글 2027년 TSMC 등 칩 생산량 엔비디아 수준 전망",
+        "오픈AI·앤트로픽 수주로 2029년까지 TPU 출하 가시성 확보",
+        "UBS, 2027년 구글 TPU 패키징 물량 900만대로 GPU 상회 예상"
+      ],
+      "url": "https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/"
+    },
+    {
+      "scope": "daily",
+      "tag": "해외",
+      "press": "TrendForce(영문)",
+      "time": "12/30",
+      "title": "인피니언, 일본 레조낙과 200mm SiC 에피 웨이퍼 다년 공급계약",
+      "summary": [
+        "인피니언, 日 레조낙과 200mm SiC 에피 소재 다년 공급계약 체결",
+        "기존 150mm에서 200mm SiC 양산 전환 및 공급망 다변화 목적",
+        "레조낙, 쇼와덴코·히타치케미칼 통합사로 에피 웨이퍼 추가 공급"
+      ],
+      "url": "https://www.trendforce.com/news/2026/12/30/news-infineon-signs-multi-year-supply-agreement-with-resonac-for-200mm-sic-epitaxial-materials/"
+    },
+    {
+      "scope": "weekly",
       "tag": "패키징·장비",
       "press": "FETV",
       "time": "12/29",
@@ -1060,7 +1151,7 @@
       "url": "https://www.fetv.co.kr/news/articleView.html?idxno=316100"
     },
     {
-      "scope": "daily",
+      "scope": "weekly",
       "tag": "패키징·투자",
       "press": "디일렉",
       "time": "12/29",
@@ -1073,33 +1164,7 @@
       "url": "https://www.thelec.kr/news/articleView.html?idxno=67565"
     },
     {
-      "scope": "daily",
-      "tag": "장비·공급망",
-      "press": "디일렉",
-      "time": "12/29",
-      "title": "삼성전자, 자회사 세메스 두고 테크윙과 메모리 핸들러 공동개발",
-      "summary": [
-        "세메스가 20여년 독점해온 메모리 테스트 핸들러 테크윙과 공동개발",
-        "열제어·자동화 성능 고도화…내년 초 삼성전자에 데모 장비 반입 예정",
-        "평가 통과 시 하반기부터 베트남·온양 후공정 거점 공급 기대"
-      ],
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=67522"
-    },
-    {
-      "scope": "daily",
-      "tag": "메모리·투자",
-      "press": "ZDNet",
-      "time": "12/29",
-      "title": "삼성·SK, 새해도 낸드 '전환투자' 집중…국내 팹 설비 도입 논의",
-      "summary": [
-        "캐파 증설 대신 AI용 고부가 낸드 공정 전환투자로 수익성 극대화",
-        "삼성, 시안 X2 이어 새해 평택 P2·P3서 V9 전환투자 추진",
-        "SK하이닉스, 청주 M15서 370단대 V10 전환 위해 발주 논의"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261229101708"
-    },
-    {
-      "scope": "daily",
+      "scope": "weekly",
       "tag": "인력·정책",
       "press": "산업통상부",
       "time": "12/28",
@@ -1110,32 +1175,6 @@
         "2023년부터 석·박사 1900여명 지원…권역별 성장엔진 연계 강화"
       ],
       "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172588/view?mno=&pageIndex=1"
-    },
-    {
-      "scope": "daily",
-      "tag": "해외",
-      "press": "TrendForce(영문)",
-      "time": "12/29",
-      "title": "TSMC, 2027년 1분기 첨단공정 웨이퍼 가격 5~10% 인상 검토",
-      "summary": [
-        "AI 칩 수요 급증에 2027년 1분기 첨단공정 가격 5~10% 인상 검토",
-        "2·3나노 물량 2027년까지 선점…3분기 매출 중 3·5나노 비중 61%",
-        "1월 14일 실적발표서 2027년 설비투자·해외 팹 영향 주목"
-      ],
-      "url": "https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call/"
-    },
-    {
-      "scope": "daily",
-      "tag": "해외",
-      "press": "TechPowerUp(영문)",
-      "time": "12/29",
-      "title": "인텔, 2029년까지 ASML High-NA EUV 최대 도입 고객사 유지 전망",
-      "summary": [
-        "리서치사 프로세스윈도 전망, 인텔 2029년까지 총 8대 도입으로 최대 고객",
-        "18A 양산·14A 시범·10A 개발용으로 오하이오·오리건 팹에 순차 배치",
-        "동기간 삼성전자 6대·TSMC 4대·SK하이닉스·마이크론 각 1대 도입 예상"
-      ],
-      "url": "https://www.techpowerup.com/356200/intel-to-remain-the-biggest-buyer-of-high-na-euv-systems-through-2029"
     },
     {
       "scope": "weekly",
@@ -1165,19 +1204,6 @@
     },
     {
       "scope": "weekly",
-      "tag": "메모리·공정",
-      "press": "디일렉",
-      "time": "12/27",
-      "title": "SK하이닉스 \"8단 HBM4E 조기 양산\"…삼성 대비 성능 우위 강조",
-      "summary": [
-        "업계 최초 HBM4E 8단(32GB) 개발 완료·고객사 검증용 CS 양산 조기 돌입",
-        "1c 32Gb D램·12나노 베이스 다이·어드밴스드 MR-MUF 패키징 공정 적용",
-        "핀당 16Gbps 이상·전력효율 20% 이상 개선…내년 상업 대량 공급 대비"
-      ],
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=67410"
-    },
-    {
-      "scope": "weekly",
       "tag": "기판·패키징",
       "press": "디일렉",
       "time": "12/24",
@@ -1191,19 +1217,6 @@
     },
     {
       "scope": "weekly",
-      "tag": "소재·공정",
-      "press": "디일렉",
-      "time": "12/24",
-      "title": "삼성 EUV 블랭크마스크 국산화 눈앞…내년 2월 재평가",
-      "summary": [
-        "삼성전자, 내년 2월 4나노 양산서 에스앤에스텍 EUV 블랭크마스크 재평가",
-        "기존 일본 호야 제품 대체 위한 기술변경통지(ECN) 및 수율 비교 절차 진행",
-        "4월 1차 평가서 일부 파티클 초과 후 공정·부품 개선…첫 양산 매출 기대"
-      ],
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=67390"
-    },
-    {
-      "scope": "weekly",
       "tag": "인력·채용",
       "press": "아이뉴스24",
       "time": "12/24",
@@ -1214,32 +1227,6 @@
         "내년 상반기 대학본부 최종안 확정 시 2028학년도 대입부터 신입생 모집"
       ],
       "url": "https://www.inews24.com/view/9991721"
-    },
-    {
-      "scope": "weekly",
-      "tag": "시황·가격",
-      "press": "ZDNet",
-      "time": "12/23",
-      "title": "서버용 DDR5 메모리 현물가격, 고점 대비 40% 하락",
-      "summary": [
-        "서버용 DDR5 32GB 모듈 현물가 9월 말 2190달러서 21일 1235달러로 44% 하락",
-        "DDR5 16Gb 모듈 현물가도 50.83달러로 11월 고정거래가(51달러) 하회",
-        "美 대중 수출통제 강화로 中 빅테크 서버 수요 둔화 및 계약 조정 요구 영향"
-      ],
-      "url": "https://zdnet.co.kr/view/?no=20261223155005"
-    },
-    {
-      "scope": "weekly",
-      "tag": "해외",
-      "press": "TrendForce(영문)",
-      "time": "12/23",
-      "title": "이비덴 기판 생산능력 2035년까지 사실상 완판…중국 고객사 여력 없어",
-      "summary": [
-        "日 이비덴 가와시마 사장, 기존·계획 기판 생산능력 2035년까지 거의 예약 완료",
-        "엔비디아·인텔·AMD 등 美 고객사 수요 집중으로 중국 고객사 배정 여력 없어",
-        "2030년 이후 가동 예정 신공장 4곳(총 2조엔, 약 124억달러 투자)까지 선계약"
-      ],
-      "url": "https://www.trendforce.com/news/2026/12/23/news-ibidens-substrate-capacity-reportedly-nearly-sold-out-through-2035-leaving-no-room-for-chinese-customers/"
     }
   ],
   "ticker": [
